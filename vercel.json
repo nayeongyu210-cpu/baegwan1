@@ -33,6 +33,38 @@
     {
       "source": "/sitemaps/regions-:page(\\d+).xml",
       "destination": "/api/region?kind=sitemap&page=:page"
+    },
+    {
+      "source": "/service",
+      "destination": "/api/region?kind=content&contentPath=service"
+    },
+    {
+      "source": "/service/:slug",
+      "destination": "/api/region?kind=content&contentPath=service/:slug"
+    },
+    {
+      "source": "/guide",
+      "destination": "/api/region?kind=content&contentPath=guide"
+    },
+    {
+      "source": "/guide/:slug",
+      "destination": "/api/region?kind=content&contentPath=guide/:slug"
+    },
+    {
+      "source": "/workcases",
+      "destination": "/api/region?kind=content&contentPath=workcases"
+    },
+    {
+      "source": "/workcases/:slug",
+      "destination": "/api/region?kind=content&contentPath=workcases/:slug"
+    },
+    {
+      "source": "/llms.txt",
+      "destination": "/api/region?kind=llms"
+    },
+    {
+      "source": "/sitemap-cases.xml",
+      "destination": "/api/region?kind=sitemap&section=cases"
     }
   ]
 }
