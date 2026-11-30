@@ -1,0 +1,434 @@
+[
+  {
+    "id": "photo-01",
+    "image": "/images/worksets/work-01.webp",
+    "building": "미용실",
+    "service": "drain",
+    "cause": "샴푸대에 쌓인 머리카락으로 배수 지연",
+    "action": "거름망과 배수구의 머리카락 제거",
+    "result": "통수 상태 확인"
+  },
+  {
+    "id": "photo-02",
+    "image": "/images/worksets/work-02.webp",
+    "building": "어린이시설 화장실",
+    "service": "toilet",
+    "cause": "변기 안으로 들어간 장난감 자동차로 물내림 불량",
+    "action": "흡입 장비로 자동차 회수",
+    "result": "물내림 정상화"
+  },
+  {
+    "id": "photo-03",
+    "image": "/images/worksets/work-03.webp",
+    "building": "상가 세면대",
+    "service": "drain",
+    "cause": "트랩 안 휴지·포장재로 물 고임",
+    "action": "트랩 분해 후 이물질 제거·재조립",
+    "result": "세면대 배수 확인"
+  },
+  {
+    "id": "photo-04",
+    "image": "/images/worksets/work-04.webp",
+    "building": "건물 지하주차장",
+    "service": "drain",
+    "cause": "집수정 펌프와 배출 상태 점검",
+    "action": "고인 물 배출 및 펌프 작업",
+    "result": "배출 흐름 확인"
+  },
+  {
+    "id": "photo-05",
+    "image": "/images/worksets/work-05.webp",
+    "building": "주거용 욕실",
+    "service": "drain",
+    "cause": "배수구에 엉킨 머리카락으로 물 고임",
+    "action": "덮개 개방 후 이물질 제거",
+    "result": "바닥 배수 확인"
+  },
+  {
+    "id": "photo-06",
+    "image": "/images/worksets/work-06.webp",
+    "building": "건물 공용배관",
+    "service": "jetting",
+    "cause": "배관 내부 섬유성 이물질로 통수 구간 좁아짐",
+    "action": "내시경 확인과 관내 이물질 정리",
+    "result": "배관 내부 흐름 확인"
+  },
+  {
+    "id": "photo-07",
+    "image": "/images/worksets/work-07.webp",
+    "building": "단독주택 마당",
+    "service": "leak",
+    "cause": "화단 옆 바닥 젖음과 매립 배관 누수 의심",
+    "action": "탐지 후 배관 연결부 노출·보수",
+    "result": "교체 연결부 확인"
+  },
+  {
+    "id": "photo-08",
+    "image": "/images/worksets/work-08.webp",
+    "building": "주거용 화장실",
+    "service": "toilet",
+    "cause": "변기에 들어간 칫솔로 물내림 불량",
+    "action": "흡입 장비로 칫솔 회수",
+    "result": "변기 물내림 확인"
+  },
+  {
+    "id": "photo-09",
+    "image": "/images/worksets/work-09.webp",
+    "building": "빌라 화장실",
+    "service": "repair",
+    "cause": "변기 하부 주변 물샘과 배수 밀봉 부속 손상",
+    "action": "변기 분리 후 밀봉 부속 교체·재설치",
+    "result": "설치 상태 확인"
+  },
+  {
+    "id": "photo-10",
+    "image": "/images/worksets/work-10.webp",
+    "building": "공동주택 주차장",
+    "service": "jetting",
+    "cause": "우수관에 유입된 나무뿌리로 빗물 고임",
+    "action": "고압세척으로 뿌리와 퇴적물 정리",
+    "result": "우수관 배출 확인"
+  },
+  {
+    "id": "photo-11",
+    "image": "/images/worksets/work-11.webp",
+    "building": "세탁실",
+    "service": "drain",
+    "cause": "세탁기 배수 필터의 동전·단추·보풀로 물 고임",
+    "action": "필터 분리 청소와 잔수 배출",
+    "result": "세탁조 잔수 배출 확인"
+  },
+  {
+    "id": "photo-12",
+    "image": "/images/worksets/work-12.webp",
+    "building": "주택 보일러실",
+    "service": "leak",
+    "cause": "배관 하부 젖음과 균열 부위 물방울",
+    "action": "탐지 장비 점검 및 배관 하부 확인",
+    "result": "물샘 위치 확인"
+  },
+  {
+    "id": "photo-13",
+    "image": "/images/worksets/work-13.webp",
+    "building": "상가 외부배관",
+    "service": "jetting",
+    "cause": "관벽의 두꺼운 기름때로 배수 단면 축소",
+    "action": "내시경 확인 후 고압세척",
+    "result": "관내 퇴적물 정리 상태 확인"
+  },
+  {
+    "id": "photo-14",
+    "image": "/images/worksets/work-14.webp",
+    "building": "다세대주택 세탁실",
+    "service": "drain",
+    "cause": "바닥 배수 거름망의 보풀로 배수 지연",
+    "action": "거름망을 꺼내 보풀과 찌꺼기 제거",
+    "result": "바닥 배수 상태 확인"
+  },
+  {
+    "id": "photo-15",
+    "image": "/images/worksets/work-15.webp",
+    "building": "수산물 음식점",
+    "service": "jetting",
+    "cause": "배수 점검구에 쌓인 비늘·찌꺼기로 역류",
+    "action": "고압세척과 이물질 수거",
+    "result": "배수 흐름 확인"
+  },
+  {
+    "id": "photo-16",
+    "image": "/images/worksets/work-16.webp",
+    "building": "상가 건물 옥상",
+    "service": "repair",
+    "cause": "우수관 연결부 손상과 물 고임",
+    "action": "내시경으로 연결부 확인 후 배관 보수",
+    "result": "보수 연결 상태 확인"
+  },
+  {
+    "id": "photo-17",
+    "image": "/images/worksets/work-17.webp",
+    "building": "건물 기계실",
+    "service": "repair",
+    "cause": "대구경 배수관 엘보 균열로 물샘",
+    "action": "손상된 엘보 절단·교체",
+    "result": "배관 연결부 점검"
+  },
+  {
+    "id": "photo-18",
+    "image": "/images/worksets/work-18.webp",
+    "building": "상가 화장실",
+    "service": "toilet",
+    "cause": "변기 안에 뭉친 휴지로 물 고임",
+    "action": "흡입 장비로 뭉친 휴지 회수",
+    "result": "물내림 정상화"
+  },
+  {
+    "id": "photo-19",
+    "image": "/images/worksets/work-19.webp",
+    "building": "단독주택 계량기함",
+    "service": "repair",
+    "cause": "수도계량기 연결부의 손상된 고무 패킹",
+    "action": "연결부 분해와 패킹 교체",
+    "result": "재체결 상태 확인"
+  },
+  {
+    "id": "photo-20",
+    "image": "/images/worksets/work-20.webp",
+    "building": "아파트 다용도실",
+    "service": "repair",
+    "cause": "급수 호스 연결 패킹 손상으로 물방울 발생",
+    "action": "패킹 교체 후 호스 재연결",
+    "result": "수전 연결부 점검"
+  },
+  {
+    "id": "photo-21",
+    "image": "/images/worksets/work-21.webp",
+    "building": "원룸 세면대",
+    "service": "drain",
+    "cause": "배수 트랩의 머리카락·찌꺼기로 배수 지연",
+    "action": "트랩 분해 청소와 재조립",
+    "result": "세면대 배수 확인"
+  },
+  {
+    "id": "photo-22",
+    "image": "/images/worksets/work-22.webp",
+    "building": "주택가 공용하수관",
+    "service": "drain",
+    "cause": "점검구 내부에 쌓인 휴지·이물질로 역류",
+    "action": "점검구 개방과 뭉친 이물질 수거",
+    "result": "통수 공간 확보"
+  },
+  {
+    "id": "photo-23",
+    "image": "/images/worksets/work-23.webp",
+    "building": "단독주택 외부 수도관",
+    "service": "thaw",
+    "cause": "노출 수도관 내부 결빙으로 출수 불량",
+    "action": "해빙 장비를 연결해 결빙 구간 작업",
+    "result": "출수 상태 확인"
+  },
+  {
+    "id": "photo-24",
+    "image": "/images/worksets/work-24.webp",
+    "building": "오피스텔 화장실",
+    "service": "toilet",
+    "cause": "변기 입구에 걸린 플라스틱 이물질",
+    "action": "흡입 장비로 이물질 회수",
+    "result": "물내림 정상화"
+  },
+  {
+    "id": "photo-25",
+    "image": "/images/worksets/work-25.webp",
+    "building": "아파트 난방 분배기",
+    "service": "leak",
+    "cause": "분배기 연결 너트 주변 물방울과 젖음",
+    "action": "연결 부속 교체와 압력 점검",
+    "result": "연결부 물샘 여부 점검"
+  },
+  {
+    "id": "photo-26",
+    "image": "/images/worksets/work-26.webp",
+    "building": "원룸 화장실",
+    "service": "toilet",
+    "cause": "변기에 들어간 플라스틱 집게로 배수 불량",
+    "action": "흡입 장비로 집게 회수",
+    "result": "물내림 확인"
+  },
+  {
+    "id": "photo-27",
+    "image": "/images/worksets/work-27.webp",
+    "building": "공장 작업장",
+    "service": "drain",
+    "cause": "트렌치에 쌓인 슬러지로 바닥 물 고임",
+    "action": "그레이팅 개방 후 흡입 장비로 슬러지 수거",
+    "result": "트렌치 정리 상태 확인"
+  },
+  {
+    "id": "photo-28",
+    "image": "/images/worksets/work-28.webp",
+    "building": "상가 공용배관",
+    "service": "jetting",
+    "cause": "관벽에 붙은 침전물로 배수 구간 좁아짐",
+    "action": "회전 장비 작업과 내시경 재확인",
+    "result": "관내 통수 구간 확인"
+  },
+  {
+    "id": "photo-29",
+    "image": "/images/worksets/work-29.webp",
+    "building": "빌라 화장실",
+    "service": "toilet",
+    "cause": "변기 안으로 들어간 플라스틱 뚜껑",
+    "action": "흡입 장비로 뚜껑 회수",
+    "result": "변기 물내림 확인"
+  },
+  {
+    "id": "photo-30",
+    "image": "/images/worksets/work-30.webp",
+    "building": "상가 복도 천장",
+    "service": "leak",
+    "cause": "천장 얼룩과 동관 연결부의 물방울",
+    "action": "열화상 점검 후 천장 개방",
+    "result": "물샘 연결부 확인"
+  },
+  {
+    "id": "photo-31",
+    "image": "/images/worksets/work-31.webp",
+    "building": "아파트 거실",
+    "service": "leak",
+    "cause": "벽 가까운 마루 들뜸과 매립관 누수 의심",
+    "action": "청음 탐지 후 바닥 일부 개방",
+    "result": "배관 손상 위치 확인"
+  },
+  {
+    "id": "photo-32",
+    "image": "/images/worksets/work-32.webp",
+    "building": "학교 건물 옥상",
+    "service": "drain",
+    "cause": "우수구 주변 낙엽·솔잎으로 빗물 고임",
+    "action": "덮개 분리 후 낙엽과 이물질 수거",
+    "result": "우수구 통수 상태 확인"
+  },
+  {
+    "id": "photo-33",
+    "image": "/images/worksets/work-33.webp",
+    "building": "공동주택 복도",
+    "service": "leak",
+    "cause": "점검구 주변 천장 얼룩과 배관 연결부 물샘",
+    "action": "압력 장비 점검과 연결부 보수",
+    "result": "연결부 재점검"
+  },
+  {
+    "id": "photo-34",
+    "image": "/images/worksets/work-34.webp",
+    "building": "음식점 주방",
+    "service": "drain",
+    "cause": "트렌치 거름망의 음식물 찌꺼기로 물 고임",
+    "action": "거름망과 배수 통로 청소",
+    "result": "트렌치 배수 확인"
+  },
+  {
+    "id": "photo-35",
+    "image": "/images/worksets/work-35.webp",
+    "building": "음식점 외부배관",
+    "service": "jetting",
+    "cause": "배수 점검구의 굳은 유지방으로 역류",
+    "action": "고압세척으로 기름때 제거",
+    "result": "점검구 배수 흐름 확인"
+  },
+  {
+    "id": "photo-36",
+    "image": "/images/worksets/work-36.webp",
+    "building": "꽃집 앞 하수관",
+    "service": "jetting",
+    "cause": "배수관을 막은 뿌리와 식물 찌꺼기",
+    "action": "고압세척과 뿌리·이물질 수거",
+    "result": "배출구 통수 공간 확인"
+  },
+  {
+    "id": "photo-37",
+    "image": "/images/worksets/work-37.webp",
+    "building": "카페 제빙기",
+    "service": "drain",
+    "cause": "배수 호스 안 침전물로 바닥 물 고임",
+    "action": "호스 분리와 흡입 청소",
+    "result": "배수 호스 통수 확인"
+  },
+  {
+    "id": "photo-38",
+    "image": "/images/worksets/work-38.webp",
+    "building": "아파트 싱크대",
+    "service": "repair",
+    "cause": "하부 주름 배수 호스 찢어짐으로 물샘",
+    "action": "손상 호스 분리 후 새 배수 호스 연결",
+    "result": "연결부 상태 확인"
+  },
+  {
+    "id": "photo-39",
+    "image": "/images/worksets/work-39.webp",
+    "building": "원룸 싱크대",
+    "service": "sink",
+    "cause": "배수 트랩 찌꺼기로 배수 지연",
+    "action": "트랩 분리 청소 후 흡입 작업",
+    "result": "싱크대 배수 확인"
+  },
+  {
+    "id": "photo-40",
+    "image": "/images/worksets/work-40.webp",
+    "building": "상가 남자화장실",
+    "service": "drain",
+    "cause": "소변기 배수구의 굳은 침전물로 배수 불량",
+    "action": "배수 부속 분리와 침전물 제거",
+    "result": "소변기 배수 확인"
+  },
+  {
+    "id": "photo-41",
+    "image": "/images/worksets/work-41.webp",
+    "building": "제과점 작업실",
+    "service": "sink",
+    "cause": "싱크대 거름통의 반죽 찌꺼기로 물 고임",
+    "action": "거름통을 꺼내 반죽과 음식물 제거",
+    "result": "싱크대 배수 확인"
+  },
+  {
+    "id": "photo-42",
+    "image": "/images/worksets/work-42.webp",
+    "building": "숙박시설 화장실",
+    "service": "toilet",
+    "cause": "변기 배수 입구에 걸린 작은 플라스틱 이물질",
+    "action": "회수 도구와 흡입 장비로 이물질 제거",
+    "result": "변기 통수 상태 확인"
+  },
+  {
+    "id": "photo-43",
+    "image": "/images/worksets/work-43.webp",
+    "building": "상가 앞 배수관",
+    "service": "jetting",
+    "cause": "관내로 자란 나무뿌리로 배수 불량",
+    "action": "내시경 확인 후 회전 장비로 뿌리 제거",
+    "result": "수거한 뿌리와 배수 상태 확인"
+  },
+  {
+    "id": "photo-44",
+    "image": "/images/worksets/work-44.webp",
+    "building": "아파트 샤워부스",
+    "service": "repair",
+    "cause": "하단 물막이 패킹 손상으로 바깥 물샘",
+    "action": "손상된 물막이 제거 후 새 패킹 장착",
+    "result": "하단 밀착 상태 확인"
+  },
+  {
+    "id": "photo-45",
+    "image": "/images/worksets/work-45.webp",
+    "building": "공용 샤워실",
+    "service": "drain",
+    "cause": "배수구의 굳은 잔재와 퇴적물로 물 고임",
+    "action": "배수구 주변 잔재 정리와 관통 작업",
+    "result": "물을 흘려 배수 확인"
+  },
+  {
+    "id": "photo-46",
+    "image": "/images/worksets/work-46.webp",
+    "building": "주택 마당 배수로",
+    "service": "drain",
+    "cause": "집수정에 쌓인 낙엽·토사로 빗물 고임",
+    "action": "덮개 개방 후 낙엽과 토사 수거",
+    "result": "배수 통로 정리"
+  },
+  {
+    "id": "photo-47",
+    "image": "/images/worksets/work-47.webp",
+    "building": "빌라 욕실",
+    "service": "drain",
+    "cause": "욕조 배수구 머리카락 뭉치로 물 고임",
+    "action": "배수구 개방과 흡입 작업",
+    "result": "욕조 배수 확인"
+  },
+  {
+    "id": "photo-48",
+    "image": "/images/worksets/work-48.webp",
+    "building": "음식점 주방 집수정",
+    "service": "jetting",
+    "cause": "음식물·기름때와 이물질로 역류",
+    "action": "고압세척으로 관내 찌꺼기 정리",
+    "result": "유입 배관 배출 확인"
+  }
+]
