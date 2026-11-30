@@ -1,4 +1,4 @@
-const {data,regions,parseRoute,render,renderGuide,buildingGuideFeedItem,directory,sitemapPaths,urlPath,origin}=require('../lib/region-pages.cjs');
+const {data,regions,parseRoute,render,renderGuide,buildingGuideFeedItem,directory,sitemapPaths,sitemapGroups,urlPath,origin}=require('../lib/region-pages.cjs');
 const xml=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[c]));
 module.exports=(req,res)=>{
  res.setHeader('X-Content-Type-Options','nosniff');
@@ -28,11 +28,21 @@ module.exports=(req,res)=>{
 </rss>`);
  }
  if(kind==='sitemap'){
-  const paths=sitemapPaths(),size=8000,count=Math.ceil(paths.length/size),page=q.page;
-  res.setHeader('Content-Type','application/xml; charset=utf-8');res.setHeader('Cache-Control','public, max-age=0, s-maxage=86400');
-  if(page===undefined){return res.end('<?xml version="1.0" encoding="UTF-8"?><sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+Array.from({length:count},(_,i)=>`<sitemap><loc>${origin}/sitemaps/regions-${i}.xml</loc></sitemap>`).join('')+'</sitemapindex>');}
-  if(!/^\d+$/.test(String(page))||Number(page)>=count){res.statusCode=404;return res.end('Not found');}
-  return res.end('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+paths.slice(Number(page)*size,(Number(page)+1)*size).map(p=>`<url><loc>${xml(origin+p)}</loc></url>`).join('')+'</urlset>');
+  const groups=sitemapGroups(),page=q.page,section=String(q.section||'');
+  res.setHeader('Content-Type','application/xml; charset=utf-8');res.setHeader('Cache-Control','public, max-age=0, s-maxage=3600');
+  const prefix='<?xml version="1.0" encoding="UTF-8"?>';
+  const urlset=paths=>prefix+'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+paths.map(p=>`<url><loc>${xml(origin+p)}</loc></url>`).join('')+'</urlset>';
+  if(section){
+   if(!Object.hasOwn(groups,section)){res.statusCode=404;return res.end('Not found');}
+   return res.end(urlset(groups[section]));
+  }
+  // Preserve the previously submitted child sitemap URL for existing crawlers.
+  if(page!==undefined){
+   const paths=sitemapPaths(),size=8000,count=Math.ceil(paths.length/size);
+   if(!/^\d+$/.test(String(page))||Number(page)>=count){res.statusCode=404;return res.end('Not found');}
+   return res.end(urlset(paths.slice(Number(page)*size,(Number(page)+1)*size)));
+  }
+  return res.end(prefix+'<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+Object.keys(groups).map(name=>`<sitemap><loc>${origin}/sitemap-${name}.xml</loc></sitemap>`).join('')+'</sitemapindex>');
  }
  const raw=Array.isArray(q.path)?q.path.join('/'):String(q.path||'');
  res.setHeader('Content-Type','text/html; charset=utf-8');res.setHeader('Cache-Control','public, max-age=0, s-maxage=3600, stale-while-revalidate=86400');
