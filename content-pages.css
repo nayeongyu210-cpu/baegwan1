@@ -37,3 +37,5 @@
  .case-detail .case-photos figcaption{font-size:14px;padding:5px 2px}
 }
 @media(max-width:700px){.case-gallery{grid-template-columns:1fr;gap:14px}}
+
+.case-date{font-size:14px;line-height:1.5;color:#526078;margin:0 0 8px;font-weight:600}.content-main>.case-date{font-size:16px;margin-bottom:18px}.case-date time{font-variant-numeric:tabular-nums}
