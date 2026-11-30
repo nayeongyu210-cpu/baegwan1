@@ -39,5 +39,6 @@ module.exports=(req,res)=>{
  if(!raw)return res.end(directory());
  const match=parseRoute(raw);
  if(!match){res.statusCode=404;res.setHeader('X-Robots-Tag','noindex');return res.end('<!doctype html><html lang="ko"><meta charset="utf-8"><title>지역 안내를 찾을 수 없습니다 | 배관1번가</title><p>지역 안내를 찾을 수 없습니다.</p><a href="/">배관1번가 홈으로</a></html>');}
+ if(match.redirect){res.statusCode=308;res.setHeader('Location',urlPath(match.region,match.service));return res.end();}
  return res.end(match.guide?renderGuide(match.guide):render(match.region,match.service));
 };
