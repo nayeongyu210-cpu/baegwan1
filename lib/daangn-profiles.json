@@ -1,0 +1,2193 @@
+[
+  {
+    "name": "정직한배관1번가",
+    "provinceKey": "seoul",
+    "city": "강남구",
+    "dong": "개포3동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "원스톱배관1번가",
+    "provinceKey": "seoul",
+    "city": "강남구",
+    "dong": "개포4동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "바른배관1번가",
+    "provinceKey": "seoul",
+    "city": "강동구",
+    "dong": "명일2동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "전문배관1번가",
+    "provinceKey": "seoul",
+    "city": "강동구",
+    "dong": "성내3동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "관통원배관1번가",
+    "provinceKey": "seoul",
+    "city": "강동구",
+    "dong": "암사1동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "막힘해결배관1번가",
+    "provinceKey": "seoul",
+    "city": "강북구",
+    "dong": "번3동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "배관1번가",
+    "provinceKey": "seoul",
+    "city": "강북구",
+    "dong": "수유1동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "막힘스톱배관1번가",
+    "provinceKey": "seoul",
+    "city": "강북구",
+    "dong": "수유3동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "베테랑배관1번가",
+    "provinceKey": "seoul",
+    "city": "강북구",
+    "dong": "우이동",
+    "reportedReviewCount": 2,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "든든배관1번가",
+    "provinceKey": "seoul",
+    "city": "강서구",
+    "dong": "공항동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "정석배관1번가",
+    "provinceKey": "seoul",
+    "city": "강서구",
+    "dong": "방화3동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "속시원배관1번가",
+    "provinceKey": "seoul",
+    "city": "강서구",
+    "dong": "우장산동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "뚫림왕배관1번가",
+    "provinceKey": "seoul",
+    "city": "강서구",
+    "dong": "화곡본동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "뚫림기술배관1번가",
+    "provinceKey": "seoul",
+    "city": "관악구",
+    "dong": "난곡동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "location-mismatch",
+    "observedLocation": "서울특별시 강서구 공항동"
+  },
+  {
+    "name": "척척뚫어배관1번가",
+    "provinceKey": "seoul",
+    "city": "관악구",
+    "dong": "남현동",
+    "reportedReviewCount": 1,
+    "url": "https://www.daangn.com/kr/local-profile/%EC%B2%99%EC%B2%99%EB%9A%AB%EC%96%B4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-jexv5v1tyt7w/",
+    "status": "matched",
+    "checkedOn": "2026-12-01",
+    "sourceTitle": "척척뚫어배관1번가 | 서울특별시 관악구 남현동 | 배관/난방 수리 | 당근 동네 업체",
+    "observedRating": null,
+    "observedReviewCount": null
+  },
+  {
+    "name": "관통샷배관1번가",
+    "provinceKey": "seoul",
+    "city": "관악구",
+    "dong": "대학동",
+    "reportedReviewCount": 2,
+    "url": null,
+    "status": "location-mismatch",
+    "observedLocation": "서울특별시 강서구 우장산동"
+  },
+  {
+    "name": "뚫림원픽배관1번가",
+    "provinceKey": "seoul",
+    "city": "관악구",
+    "dong": "보라매동",
+    "reportedReviewCount": 2,
+    "url": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EB%A6%BC%EC%9B%90%ED%94%BD%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-d8y99nyo4hxz/",
+    "status": "matched",
+    "checkedOn": "2026-12-01",
+    "sourceTitle": "뚫림원픽배관1번가 | 서울특별시 관악구 보라매동 | 배관/난방 수리 | 당근 동네 업체",
+    "observedRating": null,
+    "observedReviewCount": null
+  },
+  {
+    "name": "퍼스트배관1번가",
+    "provinceKey": "seoul",
+    "city": "관악구",
+    "dong": "신원동",
+    "reportedReviewCount": 2,
+    "url": "https://www.daangn.com/kr/local-profile/%ED%8D%BC%EC%8A%A4%ED%8A%B8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-od1i5s1pr5zr/",
+    "status": "matched",
+    "checkedOn": "2026-12-01",
+    "sourceTitle": "퍼스트배관1번가 | 서울특별시 관악구 신원동 | 배관/난방 수리 | 당근 동네 업체",
+    "observedRating": 5,
+    "observedReviewCount": 2
+  },
+  {
+    "name": "다잡아배관1번가",
+    "provinceKey": "seoul",
+    "city": "관악구",
+    "dong": "조원동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "막힘출구배관1번가",
+    "provinceKey": "seoul",
+    "city": "관악구",
+    "dong": "중앙동",
+    "reportedReviewCount": 1,
+    "url": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%B6%9C%EA%B5%AC%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-19w5kk12tiao/",
+    "status": "matched",
+    "checkedOn": "2026-12-01",
+    "sourceTitle": "막힘출구배관1번가 | 서울특별시 관악구 중앙동 | 배관/난방 수리 | 당근 동네 업체",
+    "observedRating": 5,
+    "observedReviewCount": 1
+  },
+  {
+    "name": "에이스배관1번가",
+    "provinceKey": "seoul",
+    "city": "광진구",
+    "dong": "광장동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "올바른배관1번가",
+    "provinceKey": "seoul",
+    "city": "광진구",
+    "dong": "구의3동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "뻥뚫어배관1번가",
+    "provinceKey": "seoul",
+    "city": "광진구",
+    "dong": "능동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "location-mismatch",
+    "observedLocation": "서울특별시 관악구 중앙동"
+  },
+  {
+    "name": "막힘제로배관1번가",
+    "provinceKey": "seoul",
+    "city": "광진구",
+    "dong": "중곡3동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "배수해결배관1번가",
+    "provinceKey": "seoul",
+    "city": "구로구",
+    "dong": "구로1동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "해결끝판배관1번가",
+    "provinceKey": "seoul",
+    "city": "금천구",
+    "dong": "가산동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "뚫림정답배관1번가",
+    "provinceKey": "seoul",
+    "city": "노원구",
+    "dong": "공릉1동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "수리원픽스배관1번가",
+    "provinceKey": "seoul",
+    "city": "노원구",
+    "dong": "상계8동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "location-mismatch",
+    "observedLocation": "서울특별시 금천구 가산동"
+  },
+  {
+    "name": "친절더원배관1번가",
+    "provinceKey": "seoul",
+    "city": "노원구",
+    "dong": "중계4동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "location-mismatch",
+    "observedLocation": "서울특별시 금천구 시흥제2동"
+  },
+  {
+    "name": "막힘없는날배관1번가",
+    "provinceKey": "seoul",
+    "city": "도봉구",
+    "dong": "도봉1동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "시공의답배관1번가",
+    "provinceKey": "seoul",
+    "city": "도봉구",
+    "dong": "방학2동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "하수구365배관1번가",
+    "provinceKey": "seoul",
+    "city": "도봉구",
+    "dong": "창3동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "친절스마일배관1번가",
+    "provinceKey": "seoul",
+    "city": "동대문구",
+    "dong": "답십리1동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "배수콜배관1번가",
+    "provinceKey": "seoul",
+    "city": "동대문구",
+    "dong": "장안2동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "막힘원배관1번가",
+    "provinceKey": "seoul",
+    "city": "동대문구",
+    "dong": "휘경1동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "배수세이프배관1번가",
+    "provinceKey": "seoul",
+    "city": "동작구",
+    "dong": "노량진2동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "뚫림직행배관1번가",
+    "provinceKey": "seoul",
+    "city": "동작구",
+    "dong": "사당4동",
+    "reportedReviewCount": 1,
+    "url": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EB%A6%BC%EC%A7%81%ED%96%89%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-3u237t4krrsj/",
+    "status": "matched",
+    "checkedOn": "2026-12-01",
+    "sourceTitle": "뚫림직행배관1번가 | 서울특별시 동작구 사당제4동 | 배관/난방 수리 | 당근 동네 업체",
+    "observedRating": 5,
+    "observedReviewCount": 1
+  },
+  {
+    "name": "배수케어업배관1번가",
+    "provinceKey": "seoul",
+    "city": "동작구",
+    "dong": "상도1동",
+    "reportedReviewCount": 1,
+    "url": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%EC%BC%80%EC%96%B4%EC%97%85%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-fb7sww89ditw/",
+    "status": "matched",
+    "checkedOn": "2026-12-01",
+    "sourceTitle": "배수케어업배관1번가 | 서울특별시 동작구 상도제1동 | 배관/난방 수리 | 당근 동네 업체",
+    "observedRating": 5,
+    "observedReviewCount": 1
+  },
+  {
+    "name": "막힘패스배관1번가",
+    "provinceKey": "seoul",
+    "city": "마포구",
+    "dong": "공덕동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "막힘정밀배관1번가",
+    "provinceKey": "seoul",
+    "city": "마포구",
+    "dong": "도화동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "해결직통배관1번가",
+    "provinceKey": "seoul",
+    "city": "마포구",
+    "dong": "상암동",
+    "reportedReviewCount": 1,
+    "url": "https://www.daangn.com/kr/local-profile/%ED%95%B4%EA%B2%B0%EC%A7%81%ED%86%B5%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-jngox53ncigc/",
+    "status": "matched",
+    "checkedOn": "2026-12-01",
+    "sourceTitle": "해결직통배관1번가 | 서울특별시 마포구 상암동 | 배관/난방 수리 | 당근 동네 업체",
+    "observedRating": 5,
+    "observedReviewCount": 1
+  },
+  {
+    "name": "더베스트배관1번가",
+    "provinceKey": "seoul",
+    "city": "마포구",
+    "dong": "성산1동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "수리안심배관1번가",
+    "provinceKey": "seoul",
+    "city": "서대문구",
+    "dong": "남가좌2동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "배수케어온배관1번가",
+    "provinceKey": "seoul",
+    "city": "서대문구",
+    "dong": "북아현동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "복구ON배관1번가",
+    "provinceKey": "seoul",
+    "city": "서초구",
+    "dong": "반포1동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "막힘체크배관1번가",
+    "provinceKey": "seoul",
+    "city": "서초구",
+    "dong": "방배4동",
+    "reportedReviewCount": 1,
+    "url": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%B2%B4%ED%81%AC%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-y9346bcvw54y/",
+    "status": "matched",
+    "checkedOn": "2026-12-01",
+    "sourceTitle": "막힘체크배관1번가 | 서울특별시 서초구 방배4동 | 배관/난방 수리 | 당근 동네 업체",
+    "observedRating": 5,
+    "observedReviewCount": 1
+  },
+  {
+    "name": "막힘클리어배관1번가",
+    "provinceKey": "seoul",
+    "city": "서초구",
+    "dong": "양재1동",
+    "reportedReviewCount": 3,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "진단원칙배관1번가",
+    "provinceKey": "seoul",
+    "city": "성동구",
+    "dong": "사근동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "바른배수배관1번가",
+    "provinceKey": "seoul",
+    "city": "성동구",
+    "dong": "왕십리2동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "뚫림ON배관1번가",
+    "provinceKey": "seoul",
+    "city": "성동구",
+    "dong": "응봉동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "관통맥스배관1번가",
+    "provinceKey": "seoul",
+    "city": "성북구",
+    "dong": "길음1동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "해결퍼스트배관1번가",
+    "provinceKey": "seoul",
+    "city": "성북구",
+    "dong": "석관동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "시원24배관1번가",
+    "provinceKey": "seoul",
+    "city": "송파구",
+    "dong": "마천1동",
+    "reportedReviewCount": 2,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "해결에이스배관1번가",
+    "provinceKey": "seoul",
+    "city": "송파구",
+    "dong": "석촌동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "뚫어뻥배관1번가",
+    "provinceKey": "seoul",
+    "city": "송파구",
+    "dong": "오금동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "막힘없이쭉배관1번가",
+    "provinceKey": "seoul",
+    "city": "송파구",
+    "dong": "장지동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "뻥뚫리는배관1번가",
+    "provinceKey": "seoul",
+    "city": "양천구",
+    "dong": "목3동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "관통마스터배관1번가",
+    "provinceKey": "seoul",
+    "city": "양천구",
+    "dong": "신월2동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "해결OK배관1번가",
+    "provinceKey": "seoul",
+    "city": "양천구",
+    "dong": "신월3동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "막힘24배관1번가",
+    "provinceKey": "seoul",
+    "city": "양천구",
+    "dong": "신정7동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "뚫어콜배관1번가",
+    "provinceKey": "seoul",
+    "city": "영등포구",
+    "dong": "당산1동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "해결24배관1번가",
+    "provinceKey": "seoul",
+    "city": "영등포구",
+    "dong": "대림1동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "막힘프로배관1번가",
+    "provinceKey": "seoul",
+    "city": "영등포구",
+    "dong": "신길4동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "뻥뚫고배관1번가",
+    "provinceKey": "seoul",
+    "city": "용산구",
+    "dong": "이태원1동",
+    "reportedReviewCount": 1,
+    "url": "https://www.daangn.com/kr/local-profile/%EB%BB%A5%EB%9A%AB%EA%B3%A0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-c5b7wa4db6rb/",
+    "status": "matched",
+    "checkedOn": "2026-12-01",
+    "sourceTitle": "뻥뚫고배관1번가 | 서울특별시 용산구 이태원제1동 | 배관/난방 수리 | 당근 동네 업체",
+    "observedRating": 5,
+    "observedReviewCount": 1
+  },
+  {
+    "name": "막힘OK배관1번가",
+    "provinceKey": "seoul",
+    "city": "용산구",
+    "dong": "한강로동",
+    "reportedReviewCount": 1,
+    "url": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98ok%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-bc64ysmbbrse/",
+    "status": "matched",
+    "checkedOn": "2026-12-01",
+    "sourceTitle": "막힘OK배관1번가 | 서울특별시 용산구 한강로동 | 배관/난방 수리 | 당근 동네 업체",
+    "observedRating": 5,
+    "observedReviewCount": 1
+  },
+  {
+    "name": "하수구24배관1번가",
+    "provinceKey": "seoul",
+    "city": "은평구",
+    "dong": "구산동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "location-mismatch",
+    "observedLocation": "서울특별시 영등포구 대림제1동"
+  },
+  {
+    "name": "배수GO배관1번가",
+    "provinceKey": "seoul",
+    "city": "은평구",
+    "dong": "녹번동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "location-mismatch",
+    "observedLocation": "서울특별시 영등포구 신길제4동"
+  },
+  {
+    "name": "해결원픽배관1번가",
+    "provinceKey": "seoul",
+    "city": "은평구",
+    "dong": "불광2동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "막힘정석배관1번가",
+    "provinceKey": "seoul",
+    "city": "은평구",
+    "dong": "수색동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "location-mismatch",
+    "observedLocation": "서울특별시 영등포구 여의동"
+  },
+  {
+    "name": "정밀특공배관1번가",
+    "provinceKey": "seoul",
+    "city": "종로구",
+    "dong": "교남동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "배수더원배관1번가",
+    "provinceKey": "seoul",
+    "city": "종로구",
+    "dong": "부암동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "전문에이스배관1번가",
+    "provinceKey": "seoul",
+    "city": "종로구",
+    "dong": "창신3동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "해결명가배관1번가",
+    "provinceKey": "seoul",
+    "city": "종로구",
+    "dong": "혜화동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "막힘더원배관1번가",
+    "provinceKey": "seoul",
+    "city": "중구",
+    "dong": "다산동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "막힘다이렉트배관1번가",
+    "provinceKey": "seoul",
+    "city": "중구",
+    "dong": "명동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "location-mismatch",
+    "observedLocation": "서울특별시 은평구 수색동"
+  },
+  {
+    "name": "기술의차이배관1번가",
+    "provinceKey": "seoul",
+    "city": "중구",
+    "dong": "신당동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "올바른시공배관1번가",
+    "provinceKey": "seoul",
+    "city": "중랑구",
+    "dong": "면목2동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "해결정석배관1번가",
+    "provinceKey": "seoul",
+    "city": "중랑구",
+    "dong": "신내2동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "막힘플로우배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "고양시 덕양구",
+    "dong": "능곡동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "수도365배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "고양시 덕양구",
+    "dong": "원신동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "막힘한눈배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "고양시 덕양구",
+    "dong": "행신4동",
+    "reportedReviewCount": 1,
+    "url": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%ED%95%9C%EB%88%88%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-isvn2333fwkh/",
+    "status": "matched",
+    "checkedOn": "2026-12-01",
+    "sourceTitle": "막힘한눈배관1번가 | 경기도 고양시 덕양구 행신4동 | 배관/난방 수리 | 당근 동네 업체",
+    "observedRating": 5,
+    "observedReviewCount": 1
+  },
+  {
+    "name": "고침올인배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "고양시 덕양구",
+    "dong": "행주동",
+    "reportedReviewCount": 1,
+    "url": "https://www.daangn.com/kr/local-profile/%EA%B3%A0%EC%B9%A8%EC%98%AC%EC%9D%B8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-c8ojq451p7r5/",
+    "status": "matched",
+    "checkedOn": "2026-12-01",
+    "sourceTitle": "고침올인배관1번가 | 경기도 고양시 덕양구 행주동 | 배관/난방 수리 | 당근 동네 업체",
+    "observedRating": 5,
+    "observedReviewCount": 1
+  },
+  {
+    "name": "수리올픽배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "고양시 덕양구",
+    "dong": "효자동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "막힘82배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "고양시 일산동구",
+    "dong": "고봉동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "배수클릭배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "고양시 일산동구",
+    "dong": "백석1동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "배수꼼꼼봄배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "고양시 일산동구",
+    "dong": "장항1동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "하수구핵심배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "고양시 일산동구",
+    "dong": "중산2동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "뚫림부스트배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "고양시 일산서구",
+    "dong": "가좌동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "고침원케어배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "고양시 일산서구",
+    "dong": "송포동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "뚫림올패스배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "고양시 일산서구",
+    "dong": "주엽1동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "막힘딱잡아배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "고양시 일산서구",
+    "dong": "탄현동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "막힘패스업배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "과천시",
+    "dong": "부림동",
+    "reportedReviewCount": 1,
+    "url": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%ED%8C%A8%EC%8A%A4%EC%97%85%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-m9aiz2wwib96/",
+    "status": "matched",
+    "checkedOn": "2026-12-01",
+    "sourceTitle": "막힘패스업배관1번가 | 경기도 과천시 부림동 | 배관/난방 수리 | 당근 동네 업체",
+    "observedRating": 5,
+    "observedReviewCount": 1
+  },
+  {
+    "name": "고침원스톱배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "광명시",
+    "dong": "광명4동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "믿고찾아배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "광명시",
+    "dong": "하안3동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "막힌곳해결배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "광주시",
+    "dong": "쌍령동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "설비온케어배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "구리시",
+    "dong": "수택2동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "수리반듯배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "군포시",
+    "dong": "오금동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "고침늘봄배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "동두천시",
+    "dong": "소요동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "하수구꼼꼼진단배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "동두천시",
+    "dong": "중앙동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "막힘꼼꼼수리배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "부천시 소사구",
+    "dong": "심곡본동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "막힘속까지배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "부천시 소사구",
+    "dong": "옥길동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "배수365프로배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "부천시 오정구",
+    "dong": "성곡동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "수리참기준배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "부천시 오정구",
+    "dong": "오정동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "수리참괜찮은배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "부천시 원미구",
+    "dong": "도당동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "뚫림잘알배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "부천시 원미구",
+    "dong": "상2동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "배수시원끝배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "부천시 원미구",
+    "dong": "상동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "배수정밀뷰배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "부천시 원미구",
+    "dong": "약대동",
+    "reportedReviewCount": null,
+    "url": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%EC%A0%95%EB%B0%80%EB%B7%B0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-jseypq4y1yn5/",
+    "status": "matched",
+    "checkedOn": "2026-12-01",
+    "sourceTitle": "배수정밀뷰배관1번가 | 경기도 부천시 원미구 약대동 | 배관/난방 수리 | 당근 동네 업체",
+    "observedRating": null,
+    "observedReviewCount": null
+  },
+  {
+    "name": "하수구속클린배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "부천시 원미구",
+    "dong": "역곡2동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "막힘속결배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "부천시 원미구",
+    "dong": "춘의동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "배수쾌적배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "성남시 분당구",
+    "dong": "서현2동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "뚫림완벽배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "성남시 수정구",
+    "dong": "수진1동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "막힘진단샷배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "성남시 수정구",
+    "dong": "시흥동",
+    "reportedReviewCount": 2,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "막힘스캐너배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "성남시 수정구",
+    "dong": "신촌동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "막힘핵심진단배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "성남시 수정구",
+    "dong": "태평4동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "꼼꼼기준배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "성남시 중원구",
+    "dong": "금광2동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "막힘클릭온배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "성남시 중원구",
+    "dong": "도촌동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "하수부스트배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "수원시 권선구",
+    "dong": "곡선동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "배수탐색배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "수원시 권선구",
+    "dong": "금곡동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "내시경케어배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "수원시 권선구",
+    "dong": "평동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "고압마스터배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "수원시 영통구",
+    "dong": "매탄2동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "수압클리닉배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "수원시 장안구",
+    "dong": "조원2동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "믿음가득배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "수원시 팔달구",
+    "dong": "매산동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "좋은기준배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "시흥시",
+    "dong": "신천동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "바른선택배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "시흥시",
+    "dong": "월곶동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "기술의품격배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "안산시 단원구",
+    "dong": "선부1동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "정성시공배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "안산시 단원구",
+    "dong": "선부3동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "안심기술배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "안산시 단원구",
+    "dong": "와동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "명확진단배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "안산시 단원구",
+    "dong": "초지동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "기술본색배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "안산시 상록구",
+    "dong": "반월동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "참실력배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "안산시 상록구",
+    "dong": "본오1동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "믿음직배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "안산시 상록구",
+    "dong": "성포동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "굿데이배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "안산시 상록구",
+    "dong": "안산동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "정다운배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "안산시 상록구",
+    "dong": "이동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "일사천리배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "안산시 상록구",
+    "dong": "해양동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "바로체크배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "안양시 동안구",
+    "dong": "관양동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "꼼꼼픽배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "안양시 동안구",
+    "dong": "부흥동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "해결사배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "안양시 동안구",
+    "dong": "호계1동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "척척콜배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "안양시 만안구",
+    "dong": "병목안동",
+    "reportedReviewCount": null,
+    "url": "https://www.daangn.com/kr/local-profile/%EC%B2%99%EC%B2%99%EC%BD%9C%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-g9fwyz6unry6/",
+    "status": "matched",
+    "checkedOn": "2026-12-01",
+    "sourceTitle": "척척콜배관1번가 | 경기도 안양시 만안구 병목안동 | 배관/난방 수리 | 당근 동네 업체",
+    "observedRating": null,
+    "observedReviewCount": null
+  },
+  {
+    "name": "안심결배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "안양시 만안구",
+    "dong": "석수1동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "바른봄배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "안양시 만안구",
+    "dong": "석수2동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "굿초이스배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "안양시 만안구",
+    "dong": "안양2동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "베스트원배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "안양시 만안구",
+    "dong": "안양4동",
+    "reportedReviewCount": 1,
+    "url": "https://www.daangn.com/kr/local-profile/%EB%B2%A0%EC%8A%A4%ED%8A%B8%EC%9B%90%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-mhup9ks5d6zr/",
+    "status": "matched",
+    "checkedOn": "2026-12-01",
+    "sourceTitle": "베스트원배관1번가 | 경기도 안양시 만안구 안양4동 | 배관/난방 수리 | 당근 동네 업체",
+    "observedRating": 5,
+    "observedReviewCount": 1
+  },
+  {
+    "name": "참좋음배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "안양시 만안구",
+    "dong": "안양6동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "해피엔드배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "안양시 만안구",
+    "dong": "호현동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "베스트온배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "여주시",
+    "dong": "오학동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "척척맨배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "용인시 기흥구",
+    "dong": "기흥동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "홈특공대배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "용인시 기흥구",
+    "dong": "동백동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "믿고맡김배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "용인시 기흥구",
+    "dong": "영덕2동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "에이스팀배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "용인시 수지구",
+    "dong": "상현3동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "원탑케어배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "용인시 수지구",
+    "dong": "풍덕천2동",
+    "reportedReviewCount": null,
+    "url": "https://www.daangn.com/kr/local-profile/%EC%9B%90%ED%83%91%EC%BC%80%EC%96%B4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-k9kfevedhaaw/",
+    "status": "matched",
+    "checkedOn": "2026-12-01",
+    "sourceTitle": "원탑케어배관1번가 | 경기도 용인시 수지구 풍덕천2동 | 배관/난방 수리 | 당근 동네 업체",
+    "observedRating": null,
+    "observedReviewCount": null
+  },
+  {
+    "name": "블루라인배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "용인시 처인구",
+    "dong": "동부동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "드레인배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "용인시 처인구",
+    "dong": "삼가동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "일품마스터배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "용인시 처인구",
+    "dong": "유림동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "수도특공배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "용인시 처인구",
+    "dong": "중앙동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "배수청정배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "의왕시",
+    "dong": "내손1동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "시원수배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "의정부시",
+    "dong": "가능동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "하수구플러스배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "의정부시",
+    "dong": "신곡1동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "네오배수배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "의정부시",
+    "dong": "자금동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "뻥브라더스배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "파주시",
+    "dong": "금촌3동",
+    "reportedReviewCount": 1,
+    "url": "https://daangn.com/kr/local-profile/%EB%BB%A5%EB%B8%8C%EB%9D%BC%EB%8D%94%EC%8A%A4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-g2hv78ki7ck5/",
+    "status": "matched",
+    "checkedOn": "2026-12-01",
+    "sourceTitle": "뻥브라더스배관1번가 | 경기도 파주시 금촌3동 | 배관/난방 수리 | 당근 동네 업체",
+    "observedRating": 5,
+    "observedReviewCount": 1
+  },
+  {
+    "name": "뚫음원탑배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "파주시",
+    "dong": "운정1동",
+    "reportedReviewCount": null,
+    "url": "https://daangn.com/kr/local-profile/%EB%9A%AB%EC%9D%8C%EC%9B%90%ED%83%91%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-xgwmyjuyjj65/",
+    "status": "matched",
+    "checkedOn": "2026-12-01",
+    "sourceTitle": "뚫음원탑배관1번가 | 경기도 파주시 운정1동 | 배관/난방 수리 | 당근 동네 업체",
+    "observedRating": null,
+    "observedReviewCount": null
+  },
+  {
+    "name": "막힘싹둑배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "파주시",
+    "dong": "운정5동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "하수구끝판배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "평택시",
+    "dong": "비전2동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "배수크루배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "평택시",
+    "dong": "서정동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "프렌즈배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "하남시",
+    "dong": "미사3동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "뚫어패밀리배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "화성시 병점구",
+    "dong": "병점2동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "뚫어불도저배관1번가",
+    "provinceKey": "gyeonggi",
+    "city": "가평군",
+    "dong": "가평읍",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "배수챔프배관1번가",
+    "provinceKey": "incheon",
+    "city": "남동구",
+    "dong": "만수2동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "막힘연합배관1번가",
+    "provinceKey": "incheon",
+    "city": "미추홀구",
+    "dong": "도화1동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "퍼스트픽배관1번가",
+    "provinceKey": "incheon",
+    "city": "미추홀구",
+    "dong": "용현2동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "배수파워팀배관1번가",
+    "provinceKey": "incheon",
+    "city": "부평구",
+    "dong": "부평1동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "뚫어중심배관1번가",
+    "provinceKey": "incheon",
+    "city": "부평구",
+    "dong": "부평5동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "하수구직진배관1번가",
+    "provinceKey": "incheon",
+    "city": "부평구",
+    "dong": "산곡1동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "클린업배관1번가",
+    "provinceKey": "incheon",
+    "city": "부평구",
+    "dong": "십정2동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "행복동배관1번가",
+    "provinceKey": "incheon",
+    "city": "연수구",
+    "dong": "송도2동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "오늘해결배관1번가",
+    "provinceKey": "incheon",
+    "city": "영종구",
+    "dong": "운서1동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "스마일홈배관1번가",
+    "provinceKey": "incheon",
+    "city": "제물포구",
+    "dong": "송림2동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "한번에OK배관1번가",
+    "provinceKey": "incheon",
+    "city": "제물포구",
+    "dong": "신포동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "막힘처리배관1번가",
+    "provinceKey": "gangwon",
+    "city": "원주시",
+    "dong": "단구동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "보금자리배관1번가",
+    "provinceKey": "gyeongbuk",
+    "city": "경산시",
+    "dong": "중방동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "오늘맑음배관1번가",
+    "provinceKey": "gyeongbuk",
+    "city": "구미시",
+    "dong": "형곡1동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "참좋은배관1번가",
+    "provinceKey": "gyeongbuk",
+    "city": "포항시 남구",
+    "dong": "대이동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "베스트픽배관1번가",
+    "provinceKey": "gyeongnam",
+    "city": "김해시",
+    "dong": "내외동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "번개출동배관1번가",
+    "provinceKey": "gyeongnam",
+    "city": "김해시",
+    "dong": "불암동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "베테랑설비배관1번가",
+    "provinceKey": "gyeongnam",
+    "city": "김해시",
+    "dong": "진영읍",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "시원상쾌배관1번가",
+    "provinceKey": "gyeongnam",
+    "city": "사천시",
+    "dong": "향촌동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "시원타파배관1번가",
+    "provinceKey": "gyeongnam",
+    "city": "양산시",
+    "dong": "강서동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "막힘순삭배관1번가",
+    "provinceKey": "gyeongnam",
+    "city": "양산시",
+    "dong": "물금읍",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "골든타임배관1번가",
+    "provinceKey": "gyeongnam",
+    "city": "양산시",
+    "dong": "중앙동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "스피드픽배관1번가",
+    "provinceKey": "gyeongnam",
+    "city": "창원시 의창구",
+    "dong": "팔룡동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "책임시공배관1번가",
+    "provinceKey": "daegu",
+    "city": "동구",
+    "dong": "신암2동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "홈닥터스배관1번가",
+    "provinceKey": "daegu",
+    "city": "동구",
+    "dong": "안심3,4동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "원콜해결배관1번가",
+    "provinceKey": "daegu",
+    "city": "북구",
+    "dong": "국우동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "마음설비배관1번가",
+    "provinceKey": "daegu",
+    "city": "서구",
+    "dong": "비산5동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "스마일콜배관1번가",
+    "provinceKey": "daegu",
+    "city": "수성구",
+    "dong": "범물2동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "척척박사배관1번가",
+    "provinceKey": "ulsan",
+    "city": "남구",
+    "dong": "신정3동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "배수케어배관1번가",
+    "provinceKey": "ulsan",
+    "city": "중구",
+    "dong": "반구2동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "성실설비배관1번가",
+    "provinceKey": "busan",
+    "city": "강서구",
+    "dong": "신호동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "홈파트너배관1번가",
+    "provinceKey": "busan",
+    "city": "금정구",
+    "dong": "서3동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "뚫어히어로배관1번가",
+    "provinceKey": "busan",
+    "city": "금정구",
+    "dong": "장전1동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "하수구247배관1번가",
+    "provinceKey": "busan",
+    "city": "남구",
+    "dong": "대연4동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "막힘특공배관1번가",
+    "provinceKey": "busan",
+    "city": "남구",
+    "dong": "문현1동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "원스톱진단배관1번가",
+    "provinceKey": "busan",
+    "city": "남구",
+    "dong": "용당동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "배수박사배관1번가",
+    "provinceKey": "busan",
+    "city": "남구",
+    "dong": "용호2동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "막힘여기배관1번가",
+    "provinceKey": "busan",
+    "city": "동구",
+    "dong": "좌천동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "뚫어메이트배관1번가",
+    "provinceKey": "busan",
+    "city": "동래구",
+    "dong": "안락1동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "전문시공배관1번가",
+    "provinceKey": "busan",
+    "city": "동래구",
+    "dong": "온천3동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "하수구클리어배관1번가",
+    "provinceKey": "busan",
+    "city": "부산진구",
+    "dong": "당감4동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "막힘처방배관1번가",
+    "provinceKey": "busan",
+    "city": "부산진구",
+    "dong": "초읍동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "설비브라더스배관1번가",
+    "provinceKey": "busan",
+    "city": "북구",
+    "dong": "덕천2동",
+    "reportedReviewCount": 2,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "뚫어대장배관1번가",
+    "provinceKey": "busan",
+    "city": "북구",
+    "dong": "화명2동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "현장전문배관1번가",
+    "provinceKey": "busan",
+    "city": "사상구",
+    "dong": "주례1동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "설비365배관1번가",
+    "provinceKey": "busan",
+    "city": "사하구",
+    "dong": "다대1동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "청년설비배관1번가",
+    "provinceKey": "busan",
+    "city": "사하구",
+    "dong": "신평1동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "막힘수사대배관1번가",
+    "provinceKey": "busan",
+    "city": "서구",
+    "dong": "남부민1동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "배수해답배관1번가",
+    "provinceKey": "busan",
+    "city": "서구",
+    "dong": "동대신2동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "하수구맨배관1번가",
+    "provinceKey": "busan",
+    "city": "수영구",
+    "dong": "남천2동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "막힌날엔배관1번가",
+    "provinceKey": "busan",
+    "city": "수영구",
+    "dong": "망미2동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "프로설비배관1번가",
+    "provinceKey": "busan",
+    "city": "연제구",
+    "dong": "거제4동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "뚫어뻥보다배관1번가",
+    "provinceKey": "busan",
+    "city": "연제구",
+    "dong": "연산6동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "정직시공배관1번가",
+    "provinceKey": "busan",
+    "city": "영도구",
+    "dong": "남항동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "수도설비배관1번가",
+    "provinceKey": "busan",
+    "city": "영도구",
+    "dong": "동삼3동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "잘뚫는집배관1번가",
+    "provinceKey": "busan",
+    "city": "중구",
+    "dong": "중앙동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "정석기술배관1번가",
+    "provinceKey": "busan",
+    "city": "해운대구",
+    "dong": "반송1동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "막힘엔역시배관1번가",
+    "provinceKey": "busan",
+    "city": "해운대구",
+    "dong": "좌3동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "제대로뚫는배관1번가",
+    "provinceKey": "busan",
+    "city": "해운대구",
+    "dong": "중2동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "참좋은설비배관1번가",
+    "provinceKey": "gwangju",
+    "city": "남구",
+    "dong": "양림동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "바른시공팀배관1번가",
+    "provinceKey": "gwangju",
+    "city": "남구",
+    "dong": "월산4동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "배수의달인배관1번가",
+    "provinceKey": "gwangju",
+    "city": "동구",
+    "dong": "지산1동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "하수구베테랑배관1번가",
+    "provinceKey": "daejeon",
+    "city": "동구",
+    "dong": "가양1동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "막힘잡는손배관1번가",
+    "provinceKey": "daejeon",
+    "city": "동구",
+    "dong": "신인동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "배관지킴이배관1번가",
+    "provinceKey": "daejeon",
+    "city": "동구",
+    "dong": "홍도동",
+    "reportedReviewCount": null,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "하수구해결단배관1번가",
+    "provinceKey": "chungnam",
+    "city": "천안시 동남구",
+    "dong": "중앙동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "하수구전문팀배관1번가",
+    "provinceKey": "chungbuk",
+    "city": "제천시",
+    "dong": "용두동",
+    "reportedReviewCount": 2,
+    "url": null,
+    "status": "not-found"
+  },
+  {
+    "name": "배수파트너스배관1번가",
+    "provinceKey": "chungbuk",
+    "city": "청주시 서원구",
+    "dong": "모충동",
+    "reportedReviewCount": 1,
+    "url": null,
+    "status": "not-found"
+  }
+]
