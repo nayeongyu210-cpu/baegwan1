@@ -39,3 +39,5 @@
 @media(max-width:700px){.case-gallery{grid-template-columns:1fr;gap:14px}}
 
 .case-date{font-size:14px;line-height:1.5;color:#526078;margin:0 0 8px;font-weight:600}.content-main>.case-date{font-size:16px;margin-bottom:18px}.case-date time{font-variant-numeric:tabular-nums}
+
+.review-totals{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;margin:14px 0 0;color:#203d7a;font-size:17px;line-height:1.6}.content-main>.review-totals{margin:0 0 28px}@media(max-width:760px){.review-totals{font-size:16px;gap:2px 6px}}
