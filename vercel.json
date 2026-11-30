@@ -7,6 +7,10 @@
   },
   "rewrites": [
     {
+      "source": "/about",
+      "destination": "/api/region?kind=content&contentPath=about"
+    },
+    {
       "source": "/regions",
       "destination": "/api/region"
     },

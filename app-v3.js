@@ -28,7 +28,8 @@ function receiptRow(rec,index){const row=document.createElement('div');row.class
 function renderIntake(){const rows=$('#intakeRows');rows.replaceChildren();for(let i=0;i<6;i++)rows.append(receiptRow(samples[(intakeIndex+i)%samples.length],i))}
 renderIntake();setInterval(()=>{if(document.hidden||intakeBusy)return;intakeBusy=true;const rows=$('#intakeRows'),height=rows.firstElementChild.getBoundingClientRect().height;const movement=rows.animate([{transform:'translateY(0)'},{transform:'translateY(-'+height+'px)'}],{duration:reduced?1:160,easing:'steps(3,end)',fill:'forwards'});movement.finished.then(()=>{intakeIndex=(intakeIndex+1)%samples.length;renderIntake();movement.cancel();intakeBusy=false})},5500);
 function reviewCard([work,name,text]){const card=document.createElement('article');card.className='review surface';const label=document.createElement('small');label.textContent='작업 내용';const title=document.createElement('h3');title.textContent=work;const body=document.createElement('p');body.textContent=text;const author=document.createElement('span');author.className='review-author';author.textContent=name+' 고객님';card.append(label,title,body,author);return card}
-const pageReviews=document.getElementById('regional-review-selection')?JSON.parse(document.getElementById('regional-review-selection').textContent):reviews;
+const selectedReviewData=document.getElementById('regional-review-selection')||document.getElementById('home-review-selection');
+const pageReviews=selectedReviewData?JSON.parse(selectedReviewData.textContent):reviews;
 $('#reviewTrack').replaceChildren();
 for(let i=0;i<2;i++){const set=document.createElement('div');set.className='review-set';if(i){set.setAttribute('aria-hidden','true');set.inert=true}pageReviews.forEach(r=>set.append(reviewCard(r)));$('#reviewTrack').append(set)}
 function stepReview(dir){const track=$('#reviewTrack'),animation=track.getAnimations()[0];if(animation){const duration=Number(animation.effect.getTiming().duration);animation.currentTime=((Number(animation.currentTime)+dir*duration/pageReviews.length)%duration+duration)%duration}else $('#reviewMarquee').scrollBy({left:dir*260,behavior:'smooth'})}
@@ -50,3 +51,4 @@ if(!reduced&&caseRail){
 function toggleContact(force){const button=document.querySelector('.contact-launch');const options=document.getElementById('contactOptions');const open=typeof force==='boolean'?force:button.getAttribute('aria-expanded')!=='true';button.setAttribute('aria-expanded',String(open));button.setAttribute('aria-label',open?'상담 메뉴 닫기':'전화·카카오톡 상담 열기');options.hidden=!open;}
 document.addEventListener('click',event=>{if(!event.target.closest('.contact-widget'))toggleContact(false)});
 document.addEventListener('keydown',event=>{if(event.key==='Escape'){const wasOpen=document.querySelector('.contact-launch').getAttribute('aria-expanded')==='true';toggleContact(false);if(wasOpen)document.querySelector('.contact-launch').focus();}});
+
