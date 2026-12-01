@@ -11,7 +11,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "개포3동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%A0%95%EC%A7%81%ED%95%9C%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-cocpxmmm21ui/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:02:36+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%A0%95%EC%A7%81%ED%95%9C%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-cocpxmmm21ui/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "원스톱배관1번가",
@@ -25,7 +36,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "개포4동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%9B%90%EC%8A%A4%ED%86%B1%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-mpydv4dd9hsc/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:02:36+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%9B%90%EC%8A%A4%ED%86%B1%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-mpydv4dd9hsc/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "바른배관1번가",
@@ -39,7 +61,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "명일제2동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%94%EB%A5%B8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-pgf6cbifmrki/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:02:36+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%94%EB%A5%B8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-pgf6cbifmrki/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "전문배관1번가",
@@ -53,7 +86,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "성내제3동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%A0%84%EB%AC%B8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-rvedqa4n47xe/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:02:45+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%A0%84%EB%AC%B8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-rvedqa4n47xe/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "관통원배관1번가",
@@ -67,7 +111,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "암사제1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EA%B4%80%ED%86%B5%EC%9B%90%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-74cg3e8qbxut/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:02:45+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EA%B4%80%ED%86%B5%EC%9B%90%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-74cg3e8qbxut/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "막힘해결배관1번가",
@@ -81,7 +136,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "번3동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%ED%95%B4%EA%B2%B0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-1raqhkyt66tz/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:02:45+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%ED%95%B4%EA%B2%B0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-1raqhkyt66tz/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "배관1번가",
@@ -95,7 +161,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "수유1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-onyj3r7qtuff/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:02:54+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-onyj3r7qtuff/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "막힘스톱배관1번가",
@@ -109,7 +186,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "수유3동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%8A%A4%ED%86%B1%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-eq6w5p6n73kf/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:02:54+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%8A%A4%ED%86%B1%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-eq6w5p6n73kf/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "베테랑배관1번가",
@@ -123,7 +211,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "우이동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B2%A0%ED%85%8C%EB%9E%91%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-jsntruxqfjy7/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:02:54+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B2%A0%ED%85%8C%EB%9E%91%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-jsntruxqfjy7/",
+      "status": "verified",
+      "reviewCount": 2,
+      "evidence": "후기 2"
+    },
+    "observedReviewCount": 2
   },
   {
     "name": "든든배관1번가",
@@ -137,7 +236,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "공항동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%93%A0%EB%93%A0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-x4sz6688w4fx/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:03:03+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%93%A0%EB%93%A0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-x4sz6688w4fx/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "정석배관1번가",
@@ -151,7 +261,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "방화제3동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%A0%95%EC%84%9D%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-wra8zu33kkdq/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:03:03+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%A0%95%EC%84%9D%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-wra8zu33kkdq/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "속시원배관1번가",
@@ -165,7 +286,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "우장산동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%86%8D%EC%8B%9C%EC%9B%90%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-e12dd68qz3hb/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:03:03+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%86%8D%EC%8B%9C%EC%9B%90%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-e12dd68qz3hb/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "뚫림왕배관1번가",
@@ -179,7 +311,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "화곡본동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EB%A6%BC%EC%99%95%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-u9yyhpu36ed5/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:03:12+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EB%A6%BC%EC%99%95%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-u9yyhpu36ed5/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "뚫림기술배관1번가",
@@ -194,7 +337,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "난곡동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EB%A6%BC%EA%B8%B0%EC%88%A0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-ixjhbhr4vyvk/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:03:12+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EB%A6%BC%EA%B8%B0%EC%88%A0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-ixjhbhr4vyvk/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "척척뚫어배관1번가",
@@ -207,12 +361,22 @@
     "checkedOn": "2026-12-01",
     "sourceTitle": "척척뚫어배관1번가 | 서울특별시 관악구 남현동 | 배관/난방 수리 | 당근 동네 업체",
     "observedRating": null,
-    "observedReviewCount": null,
+    "observedReviewCount": 1,
     "linkSource": "owner-provided-list",
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "남현동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%B2%99%EC%B2%99%EB%9A%AB%EC%96%B4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-jexv5v1tyt7w/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:03:12+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%B2%99%EC%B2%99%EB%9A%AB%EC%96%B4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-jexv5v1tyt7w/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    }
   },
   {
     "name": "관통샷배관1번가",
@@ -227,7 +391,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "대학동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EA%B4%80%ED%86%B5%EC%83%B7%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-4sjfy5n74sgv/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:03:21+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EA%B4%80%ED%86%B5%EC%83%B7%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-4sjfy5n74sgv/",
+      "status": "verified",
+      "reviewCount": 2,
+      "evidence": "후기 2"
+    },
+    "observedReviewCount": 2
   },
   {
     "name": "뚫림원픽배관1번가",
@@ -240,12 +415,22 @@
     "checkedOn": "2026-12-01",
     "sourceTitle": "뚫림원픽배관1번가 | 서울특별시 관악구 보라매동 | 배관/난방 수리 | 당근 동네 업체",
     "observedRating": null,
-    "observedReviewCount": null,
+    "observedReviewCount": 2,
     "linkSource": "owner-provided-list",
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "보라매동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EB%A6%BC%EC%9B%90%ED%94%BD%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-d8y99nyo4hxz/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:03:21+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EB%A6%BC%EC%9B%90%ED%94%BD%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-d8y99nyo4hxz/",
+      "status": "verified",
+      "reviewCount": 2,
+      "evidence": "후기 2"
+    }
   },
   {
     "name": "퍼스트배관1번가",
@@ -263,7 +448,17 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "신원동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%ED%8D%BC%EC%8A%A4%ED%8A%B8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-od1i5s1pr5zr/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:03:21+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%ED%8D%BC%EC%8A%A4%ED%8A%B8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-od1i5s1pr5zr/",
+      "status": "verified",
+      "reviewCount": 2,
+      "evidence": "후기 2"
+    }
   },
   {
     "name": "다잡아배관1번가",
@@ -277,7 +472,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "조원동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%8B%A4%EC%9E%A1%EC%95%84%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-da95dowbigk8/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:03:28+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%8B%A4%EC%9E%A1%EC%95%84%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-da95dowbigk8/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "막힘출구배관1번가",
@@ -295,7 +501,17 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "중앙동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%B6%9C%EA%B5%AC%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-19w5kk12tiao/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:03:28+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%B6%9C%EA%B5%AC%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-19w5kk12tiao/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    }
   },
   {
     "name": "에이스배관1번가",
@@ -309,7 +525,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "광장동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%97%90%EC%9D%B4%EC%8A%A4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-q294rht8pwne/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:03:28+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%97%90%EC%9D%B4%EC%8A%A4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-q294rht8pwne/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "올바른배관1번가",
@@ -323,7 +550,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "구의제3동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%98%AC%EB%B0%94%EB%A5%B8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-typ1eqda8xdw/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:03:37+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%98%AC%EB%B0%94%EB%A5%B8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-typ1eqda8xdw/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "뻥뚫어배관1번가",
@@ -338,7 +576,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "능동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%BB%A5%EB%9A%AB%EC%96%B4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-6bir44hugkjm/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:03:37+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%BB%A5%EB%9A%AB%EC%96%B4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-6bir44hugkjm/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "막힘제로배관1번가",
@@ -352,7 +601,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "중곡제3동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%A0%9C%EB%A1%9C%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-ouoke24oy74q/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:03:37+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%A0%9C%EB%A1%9C%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-ouoke24oy74q/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "배수해결배관1번가",
@@ -366,7 +626,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "구로제1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%ED%95%B4%EA%B2%B0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-nj9gmsqwn2eo/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:03:46+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%ED%95%B4%EA%B2%B0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-nj9gmsqwn2eo/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "해결끝판배관1번가",
@@ -380,7 +651,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "가산동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%ED%95%B4%EA%B2%B0%EB%81%9D%ED%8C%90%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-uny8bpre9xs1/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:03:46+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%ED%95%B4%EA%B2%B0%EB%81%9D%ED%8C%90%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-uny8bpre9xs1/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "뚫림정답배관1번가",
@@ -394,7 +676,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "공릉1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EB%A6%BC%EC%A0%95%EB%8B%B5%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-e1aqqzv5ibik/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:03:46+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EB%A6%BC%EC%A0%95%EB%8B%B5%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-e1aqqzv5ibik/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "수리원픽스배관1번가",
@@ -409,7 +702,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "상계8동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%88%98%EB%A6%AC%EC%9B%90%ED%94%BD%EC%8A%A4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-dx6foyk9er3i/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:03:55+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%88%98%EB%A6%AC%EC%9B%90%ED%94%BD%EC%8A%A4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-dx6foyk9er3i/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "친절더원배관1번가",
@@ -424,7 +728,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "중계4동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%B9%9C%EC%A0%88%EB%8D%94%EC%9B%90%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-1dyrc2ukk5sk/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:03:55+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%B9%9C%EC%A0%88%EB%8D%94%EC%9B%90%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-1dyrc2ukk5sk/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "막힘없는날배관1번가",
@@ -438,7 +753,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "도봉제1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%97%86%EB%8A%94%EB%82%A0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-2yueqye4juqx/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:03:55+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%97%86%EB%8A%94%EB%82%A0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-2yueqye4juqx/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "시공의답배관1번가",
@@ -452,7 +778,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "방학제2동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%8B%9C%EA%B3%B5%EC%9D%98%EB%8B%B5%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-oavhm7fo7zoh/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:04:04+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%8B%9C%EA%B3%B5%EC%9D%98%EB%8B%B5%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-oavhm7fo7zoh/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "하수구365배관1번가",
@@ -466,7 +803,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "창제3동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%ED%95%98%EC%88%98%EA%B5%AC365%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-56oyrxz99vzp/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:04:04+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%ED%95%98%EC%88%98%EA%B5%AC365%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-56oyrxz99vzp/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "친절스마일배관1번가",
@@ -480,7 +828,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "답십리제1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%B9%9C%EC%A0%88%EC%8A%A4%EB%A7%88%EC%9D%BC%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-5yas67qv5wyq/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:04:04+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%B9%9C%EC%A0%88%EC%8A%A4%EB%A7%88%EC%9D%BC%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-5yas67qv5wyq/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "배수콜배관1번가",
@@ -494,7 +853,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "장안제2동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%EC%BD%9C%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-2mebf64mcafn/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:04:13+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%EC%BD%9C%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-2mebf64mcafn/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "막힘원배관1번가",
@@ -508,7 +878,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "휘경제1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%9B%90%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-8mdu5cxt983e/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:04:13+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%9B%90%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-8mdu5cxt983e/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "배수세이프배관1번가",
@@ -522,7 +903,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "노량진제2동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%EC%84%B8%EC%9D%B4%ED%94%84%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-3dd7rkwhvycr/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:04:13+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%EC%84%B8%EC%9D%B4%ED%94%84%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-3dd7rkwhvycr/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "뚫림직행배관1번가",
@@ -540,7 +932,17 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "사당제4동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EB%A6%BC%EC%A7%81%ED%96%89%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-3u237t4krrsj/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:04:22+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EB%A6%BC%EC%A7%81%ED%96%89%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-3u237t4krrsj/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    }
   },
   {
     "name": "배수케어업배관1번가",
@@ -558,7 +960,17 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "상도제1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%EC%BC%80%EC%96%B4%EC%97%85%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-fb7sww89ditw/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:04:22+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%EC%BC%80%EC%96%B4%EC%97%85%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-fb7sww89ditw/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    }
   },
   {
     "name": "막힘패스배관1번가",
@@ -572,7 +984,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "공덕동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%ED%8C%A8%EC%8A%A4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-9sobk7r224ts/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:04:22+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%ED%8C%A8%EC%8A%A4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-9sobk7r224ts/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "막힘정밀배관1번가",
@@ -586,7 +1009,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "도화동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%A0%95%EB%B0%80%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-hschyhjq123i/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:04:31+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%A0%95%EB%B0%80%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-hschyhjq123i/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "해결직통배관1번가",
@@ -604,7 +1038,17 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "상암동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%ED%95%B4%EA%B2%B0%EC%A7%81%ED%86%B5%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-jngox53ncigc/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:04:31+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%ED%95%B4%EA%B2%B0%EC%A7%81%ED%86%B5%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-jngox53ncigc/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    }
   },
   {
     "name": "더베스트배관1번가",
@@ -618,7 +1062,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "성산제1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%8D%94%EB%B2%A0%EC%8A%A4%ED%8A%B8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-464p32bdrms1/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:04:31+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%8D%94%EB%B2%A0%EC%8A%A4%ED%8A%B8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-464p32bdrms1/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "수리안심배관1번가",
@@ -632,7 +1087,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "남가좌제2동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%88%98%EB%A6%AC%EC%95%88%EC%8B%AC%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-p8uo79gbcqhw/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:04:40+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%88%98%EB%A6%AC%EC%95%88%EC%8B%AC%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-p8uo79gbcqhw/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "배수케어온배관1번가",
@@ -646,7 +1112,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "북아현동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%EC%BC%80%EC%96%B4%EC%98%A8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-trygsdjhzwu2/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:04:40+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%EC%BC%80%EC%96%B4%EC%98%A8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-trygsdjhzwu2/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "복구ON배관1번가",
@@ -660,7 +1137,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "반포1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B3%B5%EA%B5%ACon%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-sq89kkkj3vhm/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:04:40+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B3%B5%EA%B5%ACon%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-sq89kkkj3vhm/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "막힘체크배관1번가",
@@ -678,7 +1166,17 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "방배4동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%B2%B4%ED%81%AC%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-y9346bcvw54y/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:04:49+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%B2%B4%ED%81%AC%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-y9346bcvw54y/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    }
   },
   {
     "name": "막힘클리어배관1번가",
@@ -692,7 +1190,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "양재1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%ED%81%B4%EB%A6%AC%EC%96%B4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-pzbttr6hv8ha/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:04:49+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%ED%81%B4%EB%A6%AC%EC%96%B4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-pzbttr6hv8ha/",
+      "status": "verified",
+      "reviewCount": 3,
+      "evidence": "후기 3"
+    },
+    "observedReviewCount": 3
   },
   {
     "name": "진단원칙배관1번가",
@@ -706,7 +1215,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "사근동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%A7%84%EB%8B%A8%EC%9B%90%EC%B9%99%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-kzenkfoy96p7/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:04:49+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%A7%84%EB%8B%A8%EC%9B%90%EC%B9%99%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-kzenkfoy96p7/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "바른배수배관1번가",
@@ -720,7 +1240,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "왕십리제2동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%94%EB%A5%B8%EB%B0%B0%EC%88%98%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-37618av5demq/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:04:58+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%94%EB%A5%B8%EB%B0%B0%EC%88%98%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-37618av5demq/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "뚫림ON배관1번가",
@@ -734,7 +1265,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "응봉동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EB%A6%BCon%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-b1ogbpjdetdh/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:04:58+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EB%A6%BCon%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-b1ogbpjdetdh/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "관통맥스배관1번가",
@@ -748,7 +1290,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "길음제1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EA%B4%80%ED%86%B5%EB%A7%A5%EC%8A%A4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-mcm612ezf5ns/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:04:58+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EA%B4%80%ED%86%B5%EB%A7%A5%EC%8A%A4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-mcm612ezf5ns/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "해결퍼스트배관1번가",
@@ -762,7 +1315,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "석관동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%ED%95%B4%EA%B2%B0%ED%8D%BC%EC%8A%A4%ED%8A%B8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-i9uux2n5gisk/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:05:06+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%ED%95%B4%EA%B2%B0%ED%8D%BC%EC%8A%A4%ED%8A%B8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-i9uux2n5gisk/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "시원24배관1번가",
@@ -776,7 +1340,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "마천1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%8B%9C%EC%9B%9024%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-nq9k1moyvk61/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:05:06+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%8B%9C%EC%9B%9024%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-nq9k1moyvk61/",
+      "status": "verified",
+      "reviewCount": 2,
+      "evidence": "후기 2"
+    },
+    "observedReviewCount": 2
   },
   {
     "name": "해결에이스배관1번가",
@@ -790,7 +1365,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "석촌동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%ED%95%B4%EA%B2%B0%EC%97%90%EC%9D%B4%EC%8A%A4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-rcbnpxwnf52j/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:05:06+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%ED%95%B4%EA%B2%B0%EC%97%90%EC%9D%B4%EC%8A%A4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-rcbnpxwnf52j/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "뚫어뻥배관1번가",
@@ -804,7 +1390,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "오금동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EC%96%B4%EB%BB%A5%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-duapqo9xo96p/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:05:14+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EC%96%B4%EB%BB%A5%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-duapqo9xo96p/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "막힘없이쭉배관1번가",
@@ -818,7 +1415,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "장지동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%97%86%EC%9D%B4%EC%AD%89%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-pr34bix2zaav/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:05:15+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%97%86%EC%9D%B4%EC%AD%89%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-pr34bix2zaav/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "뻥뚫리는배관1번가",
@@ -832,7 +1440,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "목3동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%BB%A5%EB%9A%AB%EB%A6%AC%EB%8A%94%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-x3dpb92gtwnd/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:05:15+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%BB%A5%EB%9A%AB%EB%A6%AC%EB%8A%94%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-x3dpb92gtwnd/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "관통마스터배관1번가",
@@ -846,7 +1465,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "신월2동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EA%B4%80%ED%86%B5%EB%A7%88%EC%8A%A4%ED%84%B0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-2wbxqmv9xeb6/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:05:24+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EA%B4%80%ED%86%B5%EB%A7%88%EC%8A%A4%ED%84%B0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-2wbxqmv9xeb6/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "해결OK배관1번가",
@@ -860,7 +1490,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "신월3동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%ED%95%B4%EA%B2%B0ok%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-ye4437ar1vbz/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:05:24+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%ED%95%B4%EA%B2%B0ok%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-ye4437ar1vbz/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "막힘24배관1번가",
@@ -874,7 +1515,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "신정7동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%9824%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-py5ywmwtmi9f/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:05:25+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%9824%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-py5ywmwtmi9f/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "뚫어콜배관1번가",
@@ -888,7 +1540,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "당산제1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EC%96%B4%EC%BD%9C%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-jvyyng4n5h5w/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:05:33+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EC%96%B4%EC%BD%9C%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-jvyyng4n5h5w/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "해결24배관1번가",
@@ -902,7 +1565,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "대림제1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%ED%95%B4%EA%B2%B024%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-96xuzwrt2cex/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:05:33+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%ED%95%B4%EA%B2%B024%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-96xuzwrt2cex/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "막힘프로배관1번가",
@@ -916,7 +1590,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "신길제4동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%ED%94%84%EB%A1%9C%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-m3kx13757n53/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:05:33+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%ED%94%84%EB%A1%9C%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-m3kx13757n53/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "뻥뚫고배관1번가",
@@ -934,7 +1619,17 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "이태원제1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%BB%A5%EB%9A%AB%EA%B3%A0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-c5b7wa4db6rb/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:05:42+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%BB%A5%EB%9A%AB%EA%B3%A0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-c5b7wa4db6rb/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    }
   },
   {
     "name": "막힘OK배관1번가",
@@ -952,7 +1647,17 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "한강로동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98ok%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-bc64ysmbbrse/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:05:42+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98ok%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-bc64ysmbbrse/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    }
   },
   {
     "name": "하수구24배관1번가",
@@ -967,7 +1672,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "구산동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%ED%95%98%EC%88%98%EA%B5%AC24%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-itiursthmb28/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:05:42+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%ED%95%98%EC%88%98%EA%B5%AC24%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-itiursthmb28/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "배수GO배관1번가",
@@ -982,7 +1698,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "녹번동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98go%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-k8p3u2m1fie2/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:05:51+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98go%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-k8p3u2m1fie2/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "해결원픽배관1번가",
@@ -996,7 +1723,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "불광제2동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%ED%95%B4%EA%B2%B0%EC%9B%90%ED%94%BD%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-nfnedfakaqgm/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:05:51+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%ED%95%B4%EA%B2%B0%EC%9B%90%ED%94%BD%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-nfnedfakaqgm/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "막힘정석배관1번가",
@@ -1011,7 +1749,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "수색동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%A0%95%EC%84%9D%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-665gvcj3jbrc/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:05:51+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%A0%95%EC%84%9D%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-665gvcj3jbrc/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "정밀특공배관1번가",
@@ -1025,7 +1774,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "교남동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%A0%95%EB%B0%80%ED%8A%B9%EA%B3%B5%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-mz5fp75ix2g8/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:06:00+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%A0%95%EB%B0%80%ED%8A%B9%EA%B3%B5%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-mz5fp75ix2g8/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "배수더원배관1번가",
@@ -1039,7 +1799,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "부암동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%EB%8D%94%EC%9B%90%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-kiw1147nk1nc/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:06:00+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%EB%8D%94%EC%9B%90%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-kiw1147nk1nc/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "전문에이스배관1번가",
@@ -1053,7 +1824,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "창신제3동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%A0%84%EB%AC%B8%EC%97%90%EC%9D%B4%EC%8A%A4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-79zsyee1mrgy/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:06:00+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%A0%84%EB%AC%B8%EC%97%90%EC%9D%B4%EC%8A%A4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-79zsyee1mrgy/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "해결명가배관1번가",
@@ -1067,7 +1849,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "혜화동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%ED%95%B4%EA%B2%B0%EB%AA%85%EA%B0%80%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-yp7ad5fr88xm/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:06:09+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%ED%95%B4%EA%B2%B0%EB%AA%85%EA%B0%80%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-yp7ad5fr88xm/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "막힘더원배관1번가",
@@ -1081,7 +1874,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "다산동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EB%8D%94%EC%9B%90%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-gqkbrjpebgwt/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:06:09+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EB%8D%94%EC%9B%90%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-gqkbrjpebgwt/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "막힘다이렉트배관1번가",
@@ -1096,7 +1900,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "명동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EB%8B%A4%EC%9D%B4%EB%A0%89%ED%8A%B8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-6cvg8qmowjtn/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:06:09+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EB%8B%A4%EC%9D%B4%EB%A0%89%ED%8A%B8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-6cvg8qmowjtn/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "기술의차이배관1번가",
@@ -1110,7 +1925,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "신당동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EA%B8%B0%EC%88%A0%EC%9D%98%EC%B0%A8%EC%9D%B4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-32qtj8bvf98u/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:06:18+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EA%B8%B0%EC%88%A0%EC%9D%98%EC%B0%A8%EC%9D%B4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-32qtj8bvf98u/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "올바른시공배관1번가",
@@ -1124,7 +1950,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "면목제2동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%98%AC%EB%B0%94%EB%A5%B8%EC%8B%9C%EA%B3%B5%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-n7fnorkw9tq6/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:06:18+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%98%AC%EB%B0%94%EB%A5%B8%EC%8B%9C%EA%B3%B5%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-n7fnorkw9tq6/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "해결정석배관1번가",
@@ -1138,7 +1975,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "신내2동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%ED%95%B4%EA%B2%B0%EC%A0%95%EC%84%9D%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-7hvy4a7dvhrs/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:06:18+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%ED%95%B4%EA%B2%B0%EC%A0%95%EC%84%9D%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-7hvy4a7dvhrs/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "막힘플로우배관1번가",
@@ -1152,7 +2000,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "능곡동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%ED%94%8C%EB%A1%9C%EC%9A%B0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-sxtxyqpr1bim/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:06:25+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%ED%94%8C%EB%A1%9C%EC%9A%B0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-sxtxyqpr1bim/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "수도365배관1번가",
@@ -1166,7 +2025,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "원신동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%88%98%EB%8F%84365%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-w4igi232k3iq/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:06:25+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%88%98%EB%8F%84365%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-w4igi232k3iq/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "막힘한눈배관1번가",
@@ -1184,7 +2054,17 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "행신4동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%ED%95%9C%EB%88%88%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-isvn2333fwkh/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:06:25+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%ED%95%9C%EB%88%88%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-isvn2333fwkh/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    }
   },
   {
     "name": "고침올인배관1번가",
@@ -1202,7 +2082,17 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "행주동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EA%B3%A0%EC%B9%A8%EC%98%AC%EC%9D%B8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-c8ojq451p7r5/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:06:34+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EA%B3%A0%EC%B9%A8%EC%98%AC%EC%9D%B8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-c8ojq451p7r5/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    }
   },
   {
     "name": "수리올픽배관1번가",
@@ -1216,7 +2106,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "효자동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%88%98%EB%A6%AC%EC%98%AC%ED%94%BD%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-dc2zimnjaydr/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:06:34+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%88%98%EB%A6%AC%EC%98%AC%ED%94%BD%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-dc2zimnjaydr/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "막힘82배관1번가",
@@ -1230,7 +2128,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "고봉동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%9882%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-ampm5ukqvh8h/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:06:34+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%9882%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-ampm5ukqvh8h/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "배수클릭배관1번가",
@@ -1244,35 +2153,68 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "백석1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%ED%81%B4%EB%A6%AD%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-oxjv42qs45c2/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:06:43+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%ED%81%B4%EB%A6%AD%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-oxjv42qs45c2/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "배수꼼꼼봄배관1번가",
     "provinceKey": "gyeonggi",
     "city": "고양시 일산동구",
     "dong": "장항1동",
-    "reportedReviewCount": null,
+    "reportedReviewCount": 1,
     "url": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%EA%BC%BC%EA%BC%BC%EB%B4%84%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-cg1nbczz43wz/",
     "status": "matched",
     "linkSource": "owner-provided-list",
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "장항1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%EA%BC%BC%EA%BC%BC%EB%B4%84%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-cg1nbczz43wz/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:06:43+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%EA%BC%BC%EA%BC%BC%EB%B4%84%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-cg1nbczz43wz/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "하수구핵심배관1번가",
     "provinceKey": "gyeonggi",
     "city": "고양시 일산동구",
     "dong": "중산2동",
-    "reportedReviewCount": null,
+    "reportedReviewCount": 1,
     "url": "https://www.daangn.com/kr/local-profile/%ED%95%98%EC%88%98%EA%B5%AC%ED%95%B5%EC%8B%AC%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-im2yx3dqvznk/",
     "status": "matched",
     "linkSource": "owner-provided-list",
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "중산동",
-    "suppliedVerification": "지역확인(중산동)"
+    "suppliedVerification": "지역확인(중산동)",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%ED%95%98%EC%88%98%EA%B5%AC%ED%95%B5%EC%8B%AC%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-im2yx3dqvznk/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:06:43+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%ED%95%98%EC%88%98%EA%B5%AC%ED%95%B5%EC%8B%AC%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-im2yx3dqvznk/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "뚫림부스트배관1번가",
@@ -1286,7 +2228,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "가좌동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EB%A6%BC%EB%B6%80%EC%8A%A4%ED%8A%B8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-hzu4e5y4ufxb/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:06:52+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EB%A6%BC%EB%B6%80%EC%8A%A4%ED%8A%B8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-hzu4e5y4ufxb/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "고침원케어배관1번가",
@@ -1300,7 +2253,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "송포동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EA%B3%A0%EC%B9%A8%EC%9B%90%EC%BC%80%EC%96%B4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-6ii18yamekpa/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:06:52+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EA%B3%A0%EC%B9%A8%EC%9B%90%EC%BC%80%EC%96%B4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-6ii18yamekpa/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "뚫림올패스배관1번가",
@@ -1314,7 +2275,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "주엽1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EB%A6%BC%EC%98%AC%ED%8C%A8%EC%8A%A4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-tj65x9x29q2t/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:06:52+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EB%A6%BC%EC%98%AC%ED%8C%A8%EC%8A%A4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-tj65x9x29q2t/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "막힘딱잡아배관1번가",
@@ -1328,7 +2300,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "탄현동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EB%94%B1%EC%9E%A1%EC%95%84%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-ynjr3ft7ubzk/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:07:02+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EB%94%B1%EC%9E%A1%EC%95%84%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-ynjr3ft7ubzk/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "막힘패스업배관1번가",
@@ -1346,7 +2326,17 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "부림동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%ED%8C%A8%EC%8A%A4%EC%97%85%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-m9aiz2wwib96/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:07:02+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%ED%8C%A8%EC%8A%A4%EC%97%85%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-m9aiz2wwib96/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    }
   },
   {
     "name": "고침원스톱배관1번가",
@@ -1360,7 +2350,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "광명4동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EA%B3%A0%EC%B9%A8%EC%9B%90%EC%8A%A4%ED%86%B1%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-ck4w51sz1myy/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:07:02+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EA%B3%A0%EC%B9%A8%EC%9B%90%EC%8A%A4%ED%86%B1%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-ck4w51sz1myy/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "믿고찾아배관1번가",
@@ -1374,7 +2372,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "하안3동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%AF%BF%EA%B3%A0%EC%B0%BE%EC%95%84%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-h5nocbybuj3n/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:07:11+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%AF%BF%EA%B3%A0%EC%B0%BE%EC%95%84%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-h5nocbybuj3n/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "막힌곳해결배관1번가",
@@ -1388,7 +2397,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "쌍령동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%8C%EA%B3%B3%ED%95%B4%EA%B2%B0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-8vh87hnmnz2g/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:07:11+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%8C%EA%B3%B3%ED%95%B4%EA%B2%B0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-8vh87hnmnz2g/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "설비온케어배관1번가",
@@ -1402,21 +2419,43 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "수택2동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%84%A4%EB%B9%84%EC%98%A8%EC%BC%80%EC%96%B4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-nbirw9j2h6fr/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:07:11+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%84%A4%EB%B9%84%EC%98%A8%EC%BC%80%EC%96%B4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-nbirw9j2h6fr/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "수리반듯배관1번가",
     "provinceKey": "gyeonggi",
     "city": "군포시",
     "dong": "오금동",
-    "reportedReviewCount": null,
+    "reportedReviewCount": 1,
     "url": "https://www.daangn.com/kr/local-profile/%EC%88%98%EB%A6%AC%EB%B0%98%EB%93%AF%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-dyctvqbhsmy4/",
     "status": "matched",
     "linkSource": "owner-provided-list",
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "오금동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%88%98%EB%A6%AC%EB%B0%98%EB%93%AF%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-dyctvqbhsmy4/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:07:20+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%88%98%EB%A6%AC%EB%B0%98%EB%93%AF%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-dyctvqbhsmy4/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "고침늘봄배관1번가",
@@ -1430,7 +2469,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "소요동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EA%B3%A0%EC%B9%A8%EB%8A%98%EB%B4%84%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-sj6h9y9fvaaa/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:07:20+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EA%B3%A0%EC%B9%A8%EB%8A%98%EB%B4%84%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-sj6h9y9fvaaa/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "하수구꼼꼼진단배관1번가",
@@ -1444,7 +2494,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "중앙동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%ED%95%98%EC%88%98%EA%B5%AC%EA%BC%BC%EA%BC%BC%EC%A7%84%EB%8B%A8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-nzz6hwtv9ba9/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:07:20+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%ED%95%98%EC%88%98%EA%B5%AC%EA%BC%BC%EA%BC%BC%EC%A7%84%EB%8B%A8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-nzz6hwtv9ba9/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "막힘꼼꼼수리배관1번가",
@@ -1458,7 +2519,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "심곡본동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EA%BC%BC%EA%BC%BC%EC%88%98%EB%A6%AC%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-prvx3qo1x3oh/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:07:29+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EA%BC%BC%EA%BC%BC%EC%88%98%EB%A6%AC%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-prvx3qo1x3oh/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "막힘속까지배관1번가",
@@ -1472,7 +2544,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "옥길동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%86%8D%EA%B9%8C%EC%A7%80%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-e8cexifc7yb3/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:07:29+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%86%8D%EA%B9%8C%EC%A7%80%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-e8cexifc7yb3/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "배수365프로배관1번가",
@@ -1486,7 +2569,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "성곡동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98365%ED%94%84%EB%A1%9C%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-8jtuquz9rghs/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:07:29+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98365%ED%94%84%EB%A1%9C%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-8jtuquz9rghs/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "수리참기준배관1번가",
@@ -1500,7 +2594,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "오정동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%88%98%EB%A6%AC%EC%B0%B8%EA%B8%B0%EC%A4%80%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-qsozss8433rv/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:07:41+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%88%98%EB%A6%AC%EC%B0%B8%EA%B8%B0%EC%A4%80%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-qsozss8433rv/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "수리참괜찮은배관1번가",
@@ -1514,7 +2619,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "도당동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%88%98%EB%A6%AC%EC%B0%B8%EA%B4%9C%EC%B0%AE%EC%9D%80%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-ccxzb2uuj5dx/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:07:41+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%88%98%EB%A6%AC%EC%B0%B8%EA%B4%9C%EC%B0%AE%EC%9D%80%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-ccxzb2uuj5dx/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "뚫림잘알배관1번가",
@@ -1528,7 +2641,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "상2동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EB%A6%BC%EC%9E%98%EC%95%8C%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-puvzhdsrgr8v/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:07:42+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EB%A6%BC%EC%9E%98%EC%95%8C%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-puvzhdsrgr8v/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "배수시원끝배관1번가",
@@ -1542,7 +2666,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "상동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%EC%8B%9C%EC%9B%90%EB%81%9D%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-k44mw5e72bhy/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:07:50+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%EC%8B%9C%EC%9B%90%EB%81%9D%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-k44mw5e72bhy/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "배수정밀뷰배관1번가",
@@ -1560,7 +2692,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "약대동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%EC%A0%95%EB%B0%80%EB%B7%B0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-jseypq4y1yn5/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:07:50+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%EC%A0%95%EB%B0%80%EB%B7%B0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-jseypq4y1yn5/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "하수구속클린배관1번가",
@@ -1574,7 +2714,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "역곡2동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%ED%95%98%EC%88%98%EA%B5%AC%EC%86%8D%ED%81%B4%EB%A6%B0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-jkpj2abhnurq/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:07:50+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%ED%95%98%EC%88%98%EA%B5%AC%EC%86%8D%ED%81%B4%EB%A6%B0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-jkpj2abhnurq/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "막힘속결배관1번가",
@@ -1588,7 +2739,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "춘의동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%86%8D%EA%B2%B0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-95ehvb5hiftp/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:07:59+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%86%8D%EA%B2%B0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-95ehvb5hiftp/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "배수쾌적배관1번가",
@@ -1602,7 +2761,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "서현2동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%EC%BE%8C%EC%A0%81%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-9a18yt69obav/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:07:59+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%EC%BE%8C%EC%A0%81%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-9a18yt69obav/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "뚫림완벽배관1번가",
@@ -1616,7 +2783,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "수진1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EB%A6%BC%EC%99%84%EB%B2%BD%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-ngkj1cunajyu/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:07:59+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EB%A6%BC%EC%99%84%EB%B2%BD%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-ngkj1cunajyu/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "막힘진단샷배관1번가",
@@ -1630,7 +2808,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "시흥동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%A7%84%EB%8B%A8%EC%83%B7%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-ov4z5rzzw2wg/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:08:08+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%A7%84%EB%8B%A8%EC%83%B7%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-ov4z5rzzw2wg/",
+      "status": "verified",
+      "reviewCount": 2,
+      "evidence": "후기 2"
+    },
+    "observedReviewCount": 2
   },
   {
     "name": "막힘스캐너배관1번가",
@@ -1644,7 +2833,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "신촌동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%8A%A4%EC%BA%90%EB%84%88%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-ij1xbmw55v9u/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:08:08+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%8A%A4%EC%BA%90%EB%84%88%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-ij1xbmw55v9u/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "막힘핵심진단배관1번가",
@@ -1658,7 +2855,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "태평4동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%ED%95%B5%EC%8B%AC%EC%A7%84%EB%8B%A8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-86p2qjie6gvq/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:08:08+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%ED%95%B5%EC%8B%AC%EC%A7%84%EB%8B%A8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-86p2qjie6gvq/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "꼼꼼기준배관1번가",
@@ -1672,7 +2877,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "금광2동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EA%BC%BC%EA%BC%BC%EA%B8%B0%EC%A4%80%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-v9fh9eiur5es/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:08:17+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EA%BC%BC%EA%BC%BC%EA%B8%B0%EC%A4%80%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-v9fh9eiur5es/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "막힘클릭온배관1번가",
@@ -1686,21 +2899,43 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "도촌동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%ED%81%B4%EB%A6%AD%EC%98%A8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-qsjzsaffzihu/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:08:17+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%ED%81%B4%EB%A6%AD%EC%98%A8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-qsjzsaffzihu/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "하수부스트배관1번가",
     "provinceKey": "gyeonggi",
     "city": "수원시 권선구",
     "dong": "곡선동",
-    "reportedReviewCount": null,
+    "reportedReviewCount": 1,
     "url": "https://www.daangn.com/kr/local-profile/%ED%95%98%EC%88%98%EB%B6%80%EC%8A%A4%ED%8A%B8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-639pziwb16q5/",
     "status": "matched",
     "linkSource": "owner-provided-list",
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "곡선동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%ED%95%98%EC%88%98%EB%B6%80%EC%8A%A4%ED%8A%B8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-639pziwb16q5/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:08:17+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%ED%95%98%EC%88%98%EB%B6%80%EC%8A%A4%ED%8A%B8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-639pziwb16q5/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "배수탐색배관1번가",
@@ -1714,7 +2949,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "금곡동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%ED%83%90%EC%83%89%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-omtjhiemcszg/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:08:26+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%ED%83%90%EC%83%89%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-omtjhiemcszg/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "내시경케어배관1번가",
@@ -1728,7 +2971,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "평동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%82%B4%EC%8B%9C%EA%B2%BD%EC%BC%80%EC%96%B4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-w9514wn9g4js/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:08:26+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%82%B4%EC%8B%9C%EA%B2%BD%EC%BC%80%EC%96%B4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-w9514wn9g4js/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "고압마스터배관1번가",
@@ -1742,21 +2993,43 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "매탄2동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EA%B3%A0%EC%95%95%EB%A7%88%EC%8A%A4%ED%84%B0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-m8z4vkfxnegd/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:08:26+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EA%B3%A0%EC%95%95%EB%A7%88%EC%8A%A4%ED%84%B0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-m8z4vkfxnegd/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "수압클리닉배관1번가",
     "provinceKey": "gyeonggi",
     "city": "수원시 장안구",
     "dong": "조원2동",
-    "reportedReviewCount": null,
+    "reportedReviewCount": 1,
     "url": "https://www.daangn.com/kr/local-profile/%EC%88%98%EC%95%95%ED%81%B4%EB%A6%AC%EB%8B%89%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-tp2egr9kbn8c/",
     "status": "matched",
     "linkSource": "owner-provided-list",
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "조원2동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%88%98%EC%95%95%ED%81%B4%EB%A6%AC%EB%8B%89%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-tp2egr9kbn8c/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:08:33+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%88%98%EC%95%95%ED%81%B4%EB%A6%AC%EB%8B%89%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-tp2egr9kbn8c/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "믿음가득배관1번가",
@@ -1770,7 +3043,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "매산동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%AF%BF%EC%9D%8C%EA%B0%80%EB%93%9D%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-hv7r7fsjggio/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:08:33+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%AF%BF%EC%9D%8C%EA%B0%80%EB%93%9D%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-hv7r7fsjggio/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "좋은기준배관1번가",
@@ -1784,7 +3068,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "신천동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%A2%8B%EC%9D%80%EA%B8%B0%EC%A4%80%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-7f8cy7oo7b39/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:08:33+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%A2%8B%EC%9D%80%EA%B8%B0%EC%A4%80%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-7f8cy7oo7b39/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "바른선택배관1번가",
@@ -1798,7 +3093,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "월곶동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%94%EB%A5%B8%EC%84%A0%ED%83%9D%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-3wgjg9gam5qb/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:08:42+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%94%EB%A5%B8%EC%84%A0%ED%83%9D%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-3wgjg9gam5qb/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "기술의품격배관1번가",
@@ -1812,7 +3118,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "선부1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EA%B8%B0%EC%88%A0%EC%9D%98%ED%92%88%EA%B2%A9%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-q7vnq12xng5s/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:08:42+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EA%B8%B0%EC%88%A0%EC%9D%98%ED%92%88%EA%B2%A9%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-q7vnq12xng5s/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "정성시공배관1번가",
@@ -1826,7 +3143,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "선부3동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%A0%95%EC%84%B1%EC%8B%9C%EA%B3%B5%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-189q3sh1zdkk/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:08:42+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%A0%95%EC%84%B1%EC%8B%9C%EA%B3%B5%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-189q3sh1zdkk/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "안심기술배관1번가",
@@ -1840,7 +3168,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "와동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%95%88%EC%8B%AC%EA%B8%B0%EC%88%A0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-cupam18vkane/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:08:51+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%95%88%EC%8B%AC%EA%B8%B0%EC%88%A0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-cupam18vkane/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "명확진단배관1번가",
@@ -1854,7 +3190,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "초지동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%AA%85%ED%99%95%EC%A7%84%EB%8B%A8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-9c23yhaxj28j/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:08:51+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%AA%85%ED%99%95%EC%A7%84%EB%8B%A8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-9c23yhaxj28j/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "기술본색배관1번가",
@@ -1868,7 +3215,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "반월동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EA%B8%B0%EC%88%A0%EB%B3%B8%EC%83%89%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-gbi39e99snb4/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:08:51+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EA%B8%B0%EC%88%A0%EB%B3%B8%EC%83%89%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-gbi39e99snb4/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "참실력배관1번가",
@@ -1882,7 +3240,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "본오1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%B0%B8%EC%8B%A4%EB%A0%A5%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-zduhhz2xpb77/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:08:59+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%B0%B8%EC%8B%A4%EB%A0%A5%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-zduhhz2xpb77/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "믿음직배관1번가",
@@ -1896,7 +3265,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "성포동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%AF%BF%EC%9D%8C%EC%A7%81%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-gy56szgakkh7/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:09:00+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%AF%BF%EC%9D%8C%EC%A7%81%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-gy56szgakkh7/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "굿데이배관1번가",
@@ -1910,7 +3287,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "안산동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EA%B5%BF%EB%8D%B0%EC%9D%B4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-xkx3h88i5egf/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:09:00+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EA%B5%BF%EB%8D%B0%EC%9D%B4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-xkx3h88i5egf/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "정다운배관1번가",
@@ -1924,7 +3312,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "이동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%A0%95%EB%8B%A4%EC%9A%B4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-du47a9obo91x/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:09:08+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%A0%95%EB%8B%A4%EC%9A%B4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-du47a9obo91x/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "일사천리배관1번가",
@@ -1938,7 +3334,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "해양동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%9D%BC%EC%82%AC%EC%B2%9C%EB%A6%AC%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-32m7b7fnx92b/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:09:08+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%9D%BC%EC%82%AC%EC%B2%9C%EB%A6%AC%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-32m7b7fnx92b/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "바로체크배관1번가",
@@ -1952,7 +3356,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "관양동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%94%EB%A1%9C%EC%B2%B4%ED%81%AC%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-ebrd3a97fnsb/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:09:08+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%94%EB%A1%9C%EC%B2%B4%ED%81%AC%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-ebrd3a97fnsb/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "꼼꼼픽배관1번가",
@@ -1966,7 +3378,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "부흥동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EA%BC%BC%EA%BC%BC%ED%94%BD%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-mohd1gs6wuu4/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:09:17+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EA%BC%BC%EA%BC%BC%ED%94%BD%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-mohd1gs6wuu4/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "해결사배관1번가",
@@ -1980,7 +3400,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "호계1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%ED%95%B4%EA%B2%B0%EC%82%AC%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-ugqu7neg41x4/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:09:17+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%ED%95%B4%EA%B2%B0%EC%82%AC%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-ugqu7neg41x4/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "척척콜배관1번가",
@@ -1998,7 +3429,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "병목안동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%B2%99%EC%B2%99%EC%BD%9C%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-g9fwyz6unry6/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:09:17+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%B2%99%EC%B2%99%EC%BD%9C%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-g9fwyz6unry6/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "안심결배관1번가",
@@ -2012,7 +3451,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "석수1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%95%88%EC%8B%AC%EA%B2%B0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-wuarn5o1eopi/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:09:26+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%95%88%EC%8B%AC%EA%B2%B0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-wuarn5o1eopi/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "바른봄배관1번가",
@@ -2026,7 +3476,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "석수2동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%94%EB%A5%B8%EB%B4%84%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-kc2srikbqrzp/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:09:26+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%94%EB%A5%B8%EB%B4%84%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-kc2srikbqrzp/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "굿초이스배관1번가",
@@ -2040,7 +3498,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "안양2동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EA%B5%BF%EC%B4%88%EC%9D%B4%EC%8A%A4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-sc7crsc6p56c/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:09:26+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EA%B5%BF%EC%B4%88%EC%9D%B4%EC%8A%A4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-sc7crsc6p56c/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "베스트원배관1번가",
@@ -2058,7 +3524,17 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "안양4동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B2%A0%EC%8A%A4%ED%8A%B8%EC%9B%90%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-mhup9ks5d6zr/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:09:34+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B2%A0%EC%8A%A4%ED%8A%B8%EC%9B%90%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-mhup9ks5d6zr/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    }
   },
   {
     "name": "참좋음배관1번가",
@@ -2072,7 +3548,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "안양6동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%B0%B8%EC%A2%8B%EC%9D%8C%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-q361nm5rzut7/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:09:34+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%B0%B8%EC%A2%8B%EC%9D%8C%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-q361nm5rzut7/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "해피엔드배관1번가",
@@ -2086,7 +3573,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "호현동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%ED%95%B4%ED%94%BC%EC%97%94%EB%93%9C%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-ci189uuwsdbx/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:09:34+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%ED%95%B4%ED%94%BC%EC%97%94%EB%93%9C%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-ci189uuwsdbx/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "베스트온배관1번가",
@@ -2100,7 +3595,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "오학동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B2%A0%EC%8A%A4%ED%8A%B8%EC%98%A8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-exw1nxqvrzqm/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:09:43+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B2%A0%EC%8A%A4%ED%8A%B8%EC%98%A8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-exw1nxqvrzqm/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "척척맨배관1번가",
@@ -2114,7 +3620,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "기흥동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%B2%99%EC%B2%99%EB%A7%A8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-eoqv5ihm2kb4/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:09:43+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%B2%99%EC%B2%99%EB%A7%A8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-eoqv5ihm2kb4/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "홈특공대배관1번가",
@@ -2128,7 +3642,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "동백동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%ED%99%88%ED%8A%B9%EA%B3%B5%EB%8C%80%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-5f2d8pz6jqqj/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:09:43+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%ED%99%88%ED%8A%B9%EA%B3%B5%EB%8C%80%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-5f2d8pz6jqqj/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "믿고맡김배관1번가",
@@ -2142,7 +3667,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "영덕2동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%AF%BF%EA%B3%A0%EB%A7%A1%EA%B9%80%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-4eb4udssax9j/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:09:51+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%AF%BF%EA%B3%A0%EB%A7%A1%EA%B9%80%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-4eb4udssax9j/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "에이스팀배관1번가",
@@ -2156,7 +3692,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "상현3동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%97%90%EC%9D%B4%EC%8A%A4%ED%8C%80%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-zez1xsbqmg5z/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:09:51+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%97%90%EC%9D%B4%EC%8A%A4%ED%8C%80%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-zez1xsbqmg5z/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "원탑케어배관1번가",
@@ -2174,7 +3718,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "풍덕천2동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%9B%90%ED%83%91%EC%BC%80%EC%96%B4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-k9kfevedhaaw/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:09:51+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%9B%90%ED%83%91%EC%BC%80%EC%96%B4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-k9kfevedhaaw/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "블루라인배관1번가",
@@ -2188,7 +3740,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "동부동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B8%94%EB%A3%A8%EB%9D%BC%EC%9D%B8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-7zz48eg4yoo3/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:09:59+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B8%94%EB%A3%A8%EB%9D%BC%EC%9D%B8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-7zz48eg4yoo3/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "드레인배관1번가",
@@ -2202,7 +3762,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "삼가동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%93%9C%EB%A0%88%EC%9D%B8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-uimp6o6a8a7f/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:09:59+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%93%9C%EB%A0%88%EC%9D%B8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-uimp6o6a8a7f/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "일품마스터배관1번가",
@@ -2216,7 +3787,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "유림동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%9D%BC%ED%92%88%EB%A7%88%EC%8A%A4%ED%84%B0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-6g7dfh9xt9x4/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:10:00+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%9D%BC%ED%92%88%EB%A7%88%EC%8A%A4%ED%84%B0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-6g7dfh9xt9x4/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "수도특공배관1번가",
@@ -2230,7 +3809,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "중앙동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%88%98%EB%8F%84%ED%8A%B9%EA%B3%B5%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-pmgtb4mzmab3/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:10:08+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%88%98%EB%8F%84%ED%8A%B9%EA%B3%B5%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-pmgtb4mzmab3/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "배수청정배관1번가",
@@ -2244,7 +3834,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "내손1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%EC%B2%AD%EC%A0%95%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-hiics2q1xqm5/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:10:08+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%EC%B2%AD%EC%A0%95%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-hiics2q1xqm5/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "시원수배관1번가",
@@ -2258,7 +3859,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "가능동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%8B%9C%EC%9B%90%EC%88%98%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-7tge1ytuwfcc/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:10:08+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%8B%9C%EC%9B%90%EC%88%98%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-7tge1ytuwfcc/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "하수구플러스배관1번가",
@@ -2272,7 +3884,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "신곡1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%ED%95%98%EC%88%98%EA%B5%AC%ED%94%8C%EB%9F%AC%EC%8A%A4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-taaujcs8ap6j/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:10:17+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%ED%95%98%EC%88%98%EA%B5%AC%ED%94%8C%EB%9F%AC%EC%8A%A4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-taaujcs8ap6j/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "네오배수배관1번가",
@@ -2286,7 +3909,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "자금동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%84%A4%EC%98%A4%EB%B0%B0%EC%88%98%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-maiigse86egg/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:10:17+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%84%A4%EC%98%A4%EB%B0%B0%EC%88%98%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-maiigse86egg/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "뻥브라더스배관1번가",
@@ -2304,7 +3938,17 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "금촌3동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%BB%A5%EB%B8%8C%EB%9D%BC%EB%8D%94%EC%8A%A4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-g2hv78ki7ck5/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:10:17+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%BB%A5%EB%B8%8C%EB%9D%BC%EB%8D%94%EC%8A%A4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-g2hv78ki7ck5/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    }
   },
   {
     "name": "뚫음원탑배관1번가",
@@ -2322,7 +3966,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "운정1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EC%9D%8C%EC%9B%90%ED%83%91%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-xgwmyjuyjj65/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:10:27+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EC%9D%8C%EC%9B%90%ED%83%91%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-xgwmyjuyjj65/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "막힘싹둑배관1번가",
@@ -2336,7 +3988,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "운정5동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%8B%B9%EB%91%91%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-fadocub3sr3m/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:10:27+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%8B%B9%EB%91%91%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-fadocub3sr3m/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "하수구끝판배관1번가",
@@ -2350,7 +4010,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "비전2동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%ED%95%98%EC%88%98%EA%B5%AC%EB%81%9D%ED%8C%90%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-abep276h7chq/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:10:27+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%ED%95%98%EC%88%98%EA%B5%AC%EB%81%9D%ED%8C%90%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-abep276h7chq/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "배수크루배관1번가",
@@ -2364,7 +4035,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "서정동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%ED%81%AC%EB%A3%A8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-86em2qaugft8/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:10:36+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%ED%81%AC%EB%A3%A8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-86em2qaugft8/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "프렌즈배관1번가",
@@ -2378,7 +4060,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "미사3동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%ED%94%84%EB%A0%8C%EC%A6%88%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-3amhdcnwtvfn/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:10:36+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%ED%94%84%EB%A0%8C%EC%A6%88%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-3amhdcnwtvfn/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "뚫어패밀리배관1번가",
@@ -2392,7 +4085,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "병점2동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EC%96%B4%ED%8C%A8%EB%B0%80%EB%A6%AC%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-wfmr9fx2cgdu/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:10:36+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EC%96%B4%ED%8C%A8%EB%B0%80%EB%A6%AC%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-wfmr9fx2cgdu/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "뚫어불도저배관1번가",
@@ -2406,7 +4110,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "가평읍",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EC%96%B4%EB%B6%88%EB%8F%84%EC%A0%80%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-65y243rn1hv2/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:10:43+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EC%96%B4%EB%B6%88%EB%8F%84%EC%A0%80%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-65y243rn1hv2/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "배수챔프배관1번가",
@@ -2420,7 +4135,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "만수2동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%EC%B1%94%ED%94%84%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-crb845nxbouk/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:10:43+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%EC%B1%94%ED%94%84%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-crb845nxbouk/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "막힘연합배관1번가",
@@ -2434,7 +4157,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "도화1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%97%B0%ED%95%A9%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-b3qkmru86p36/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:10:43+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%97%B0%ED%95%A9%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-b3qkmru86p36/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "퍼스트픽배관1번가",
@@ -2448,21 +4179,43 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "용현2동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%ED%8D%BC%EC%8A%A4%ED%8A%B8%ED%94%BD%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-a97cx2xjwvv4/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:10:52+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%ED%8D%BC%EC%8A%A4%ED%8A%B8%ED%94%BD%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-a97cx2xjwvv4/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "배수파워팀배관1번가",
     "provinceKey": "incheon",
     "city": "부평구",
     "dong": "부평1동",
-    "reportedReviewCount": null,
+    "reportedReviewCount": 1,
     "url": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%ED%8C%8C%EC%9B%8C%ED%8C%80%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-puy7poz8ph7u/",
     "status": "matched",
     "linkSource": "owner-provided-list",
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "부평1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%ED%8C%8C%EC%9B%8C%ED%8C%80%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-puy7poz8ph7u/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:10:52+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%ED%8C%8C%EC%9B%8C%ED%8C%80%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-puy7poz8ph7u/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "뚫어중심배관1번가",
@@ -2476,21 +4229,40 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "부평5동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EC%96%B4%EC%A4%91%EC%8B%AC%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-tvyvppd9zfjy/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:10:52+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EC%96%B4%EC%A4%91%EC%8B%AC%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-tvyvppd9zfjy/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "하수구직진배관1번가",
     "provinceKey": "incheon",
     "city": "부평구",
     "dong": "산곡1동",
-    "reportedReviewCount": null,
+    "reportedReviewCount": 1,
     "url": "https://www.daangn.com/kr/local-profile/%ED%95%98%EC%88%98%EA%B5%AC%EC%A7%81%EC%A7%84%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-5gvx3tvfg5t4/",
     "status": "matched",
     "linkSource": "owner-provided-list",
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "산곡1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%ED%95%98%EC%88%98%EA%B5%AC%EC%A7%81%EC%A7%84%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-5gvx3tvfg5t4/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:11:01+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%ED%95%98%EC%88%98%EA%B5%AC%EC%A7%81%EC%A7%84%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-5gvx3tvfg5t4/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "클린업배관1번가",
@@ -2504,7 +4276,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "십정2동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%ED%81%B4%EB%A6%B0%EC%97%85%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-r28ea7ujenuy/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:11:01+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%ED%81%B4%EB%A6%B0%EC%97%85%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-r28ea7ujenuy/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "행복동배관1번가",
@@ -2518,21 +4298,43 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "송도2동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%ED%96%89%EB%B3%B5%EB%8F%99%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-cio15yt34tqe/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:11:01+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%ED%96%89%EB%B3%B5%EB%8F%99%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-cio15yt34tqe/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "오늘해결배관1번가",
     "provinceKey": "incheon",
     "city": "영종구",
     "dong": "운서1동",
-    "reportedReviewCount": null,
+    "reportedReviewCount": 1,
     "url": "https://www.daangn.com/kr/local-profile/%EC%98%A4%EB%8A%98%ED%95%B4%EA%B2%B0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-p2ybh86o79po/",
     "status": "matched",
     "linkSource": "owner-provided-list",
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "운서1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%98%A4%EB%8A%98%ED%95%B4%EA%B2%B0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-p2ybh86o79po/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:11:10+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%98%A4%EB%8A%98%ED%95%B4%EA%B2%B0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-p2ybh86o79po/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "스마일홈배관1번가",
@@ -2546,7 +4348,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "송림2동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%8A%A4%EB%A7%88%EC%9D%BC%ED%99%88%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-joi2tt4qc4ia/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:11:10+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%8A%A4%EB%A7%88%EC%9D%BC%ED%99%88%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-joi2tt4qc4ia/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "한번에OK배관1번가",
@@ -2560,7 +4373,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "신포동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%ED%95%9C%EB%B2%88%EC%97%90ok%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-eyhc2nywfema/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:11:10+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%ED%95%9C%EB%B2%88%EC%97%90ok%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-eyhc2nywfema/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "막힘처리배관1번가",
@@ -2574,7 +4395,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "단구동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%B2%98%EB%A6%AC%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-dz5e6pcaskdc/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:11:19+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%B2%98%EB%A6%AC%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-dz5e6pcaskdc/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "보금자리배관1번가",
@@ -2588,7 +4420,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "중방동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B3%B4%EA%B8%88%EC%9E%90%EB%A6%AC%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-oxy8ji9issc1/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:11:19+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B3%B4%EA%B8%88%EC%9E%90%EB%A6%AC%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-oxy8ji9issc1/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "오늘맑음배관1번가",
@@ -2602,7 +4445,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "형곡1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%98%A4%EB%8A%98%EB%A7%91%EC%9D%8C%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-png5byi3dm7a/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:11:19+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%98%A4%EB%8A%98%EB%A7%91%EC%9D%8C%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-png5byi3dm7a/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "참좋은배관1번가",
@@ -2616,7 +4470,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "대이동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%B0%B8%EC%A2%8B%EC%9D%80%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-cm8qt5ivyasx/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:11:27+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%B0%B8%EC%A2%8B%EC%9D%80%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-cm8qt5ivyasx/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "베스트픽배관1번가",
@@ -2630,7 +4495,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "내외동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B2%A0%EC%8A%A4%ED%8A%B8%ED%94%BD%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-312aj23w3yqi/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:11:27+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B2%A0%EC%8A%A4%ED%8A%B8%ED%94%BD%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-312aj23w3yqi/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "번개출동배관1번가",
@@ -2644,7 +4520,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "불암동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B2%88%EA%B0%9C%EC%B6%9C%EB%8F%99%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-rur1krttoce2/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:11:28+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B2%88%EA%B0%9C%EC%B6%9C%EB%8F%99%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-rur1krttoce2/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "베테랑설비배관1번가",
@@ -2658,7 +4545,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "진영읍",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B2%A0%ED%85%8C%EB%9E%91%EC%84%A4%EB%B9%84%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-tnvvhw6es85g/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:11:36+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B2%A0%ED%85%8C%EB%9E%91%EC%84%A4%EB%B9%84%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-tnvvhw6es85g/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "시원상쾌배관1번가",
@@ -2672,21 +4570,43 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "향촌동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%8B%9C%EC%9B%90%EC%83%81%EC%BE%8C%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-pb5dk8ro5f4e/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:11:36+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%8B%9C%EC%9B%90%EC%83%81%EC%BE%8C%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-pb5dk8ro5f4e/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "시원타파배관1번가",
     "provinceKey": "gyeongnam",
     "city": "양산시",
     "dong": "강서동",
-    "reportedReviewCount": null,
+    "reportedReviewCount": 1,
     "url": "https://www.daangn.com/kr/local-profile/%EC%8B%9C%EC%9B%90%ED%83%80%ED%8C%8C%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-tthbfy1zhvca/",
     "status": "matched",
     "linkSource": "owner-provided-list",
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "강서동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%8B%9C%EC%9B%90%ED%83%80%ED%8C%8C%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-tthbfy1zhvca/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:11:36+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%8B%9C%EC%9B%90%ED%83%80%ED%8C%8C%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-tthbfy1zhvca/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "막힘순삭배관1번가",
@@ -2700,7 +4620,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "물금읍",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%88%9C%EC%82%AD%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-131wo3ghhbyh/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:11:45+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%88%9C%EC%82%AD%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-131wo3ghhbyh/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "골든타임배관1번가",
@@ -2714,7 +4645,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "중앙동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EA%B3%A8%EB%93%A0%ED%83%80%EC%9E%84%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-28muoa75c95i/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:11:45+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EA%B3%A8%EB%93%A0%ED%83%80%EC%9E%84%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-28muoa75c95i/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "스피드픽배관1번가",
@@ -2728,7 +4670,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "팔룡동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%8A%A4%ED%94%BC%EB%93%9C%ED%94%BD%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-dui521kjvpmo/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:11:45+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%8A%A4%ED%94%BC%EB%93%9C%ED%94%BD%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-dui521kjvpmo/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "책임시공배관1번가",
@@ -2742,7 +4695,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "신암2동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%B1%85%EC%9E%84%EC%8B%9C%EA%B3%B5%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-9kjzr8c8sysi/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:11:54+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%B1%85%EC%9E%84%EC%8B%9C%EA%B3%B5%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-9kjzr8c8sysi/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "홈닥터스배관1번가",
@@ -2756,7 +4720,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "안심3.4동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%ED%99%88%EB%8B%A5%ED%84%B0%EC%8A%A4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-g99za9seunrz/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:11:54+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%ED%99%88%EB%8B%A5%ED%84%B0%EC%8A%A4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-g99za9seunrz/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "원콜해결배관1번가",
@@ -2770,21 +4745,43 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "국우동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%9B%90%EC%BD%9C%ED%95%B4%EA%B2%B0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-h2f4ryah5saw/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:11:54+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%9B%90%EC%BD%9C%ED%95%B4%EA%B2%B0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-h2f4ryah5saw/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "마음설비배관1번가",
     "provinceKey": "daegu",
     "city": "서구",
     "dong": "비산5동",
-    "reportedReviewCount": null,
+    "reportedReviewCount": 1,
     "url": "https://www.daangn.com/kr/local-profile/%EB%A7%88%EC%9D%8C%EC%84%A4%EB%B9%84%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-ys22n5kr47rn/",
     "status": "matched",
     "linkSource": "owner-provided-list",
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "비산5동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%88%EC%9D%8C%EC%84%A4%EB%B9%84%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-ys22n5kr47rn/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:12:03+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%88%EC%9D%8C%EC%84%A4%EB%B9%84%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-ys22n5kr47rn/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "스마일콜배관1번가",
@@ -2798,7 +4795,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "범물2동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%8A%A4%EB%A7%88%EC%9D%BC%EC%BD%9C%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-vxh21rbuir8w/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:12:03+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%8A%A4%EB%A7%88%EC%9D%BC%EC%BD%9C%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-vxh21rbuir8w/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "척척박사배관1번가",
@@ -2812,21 +4820,40 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "신정3동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%B2%99%EC%B2%99%EB%B0%95%EC%82%AC%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-5jrjsqy9dxhz/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:12:03+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%B2%99%EC%B2%99%EB%B0%95%EC%82%AC%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-5jrjsqy9dxhz/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "배수케어배관1번가",
     "provinceKey": "ulsan",
     "city": "중구",
     "dong": "반구2동",
-    "reportedReviewCount": null,
+    "reportedReviewCount": 1,
     "url": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%EC%BC%80%EC%96%B4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-zomc2115pn3m/",
     "status": "matched",
     "linkSource": "owner-provided-list",
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "반구2동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%EC%BC%80%EC%96%B4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-zomc2115pn3m/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:12:11+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%EC%BC%80%EC%96%B4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-zomc2115pn3m/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "성실설비배관1번가",
@@ -2840,7 +4867,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "신호동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%84%B1%EC%8B%A4%EC%84%A4%EB%B9%84%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-ov3rvt2qyk6g/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:12:11+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%84%B1%EC%8B%A4%EC%84%A4%EB%B9%84%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-ov3rvt2qyk6g/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "홈파트너배관1번가",
@@ -2854,7 +4889,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "서제3동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%ED%99%88%ED%8C%8C%ED%8A%B8%EB%84%88%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-xxowje13v6oi/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:12:11+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%ED%99%88%ED%8C%8C%ED%8A%B8%EB%84%88%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-xxowje13v6oi/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "뚫어히어로배관1번가",
@@ -2868,7 +4911,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "장전제1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EC%96%B4%ED%9E%88%EC%96%B4%EB%A1%9C%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-tmd6ywvh44jx/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:12:20+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EC%96%B4%ED%9E%88%EC%96%B4%EB%A1%9C%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-tmd6ywvh44jx/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "하수구247배관1번가",
@@ -2882,7 +4936,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "대연제4동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%ED%95%98%EC%88%98%EA%B5%AC247%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-hgx974z3t2ms/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:12:20+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%ED%95%98%EC%88%98%EA%B5%AC247%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-hgx974z3t2ms/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "막힘특공배관1번가",
@@ -2896,7 +4961,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "문현제1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%ED%8A%B9%EA%B3%B5%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-hfw5g26zs2qz/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:12:20+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%ED%8A%B9%EA%B3%B5%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-hfw5g26zs2qz/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "원스톱진단배관1번가",
@@ -2910,7 +4983,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "용당동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%9B%90%EC%8A%A4%ED%86%B1%EC%A7%84%EB%8B%A8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-7cy71i5ub1td/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:12:29+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%9B%90%EC%8A%A4%ED%86%B1%EC%A7%84%EB%8B%A8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-7cy71i5ub1td/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "배수박사배관1번가",
@@ -2924,7 +5008,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "용호제2동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%EB%B0%95%EC%82%AC%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-7crnzorwupek/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:12:29+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%EB%B0%95%EC%82%AC%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-7crnzorwupek/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "막힘여기배관1번가",
@@ -2938,7 +5030,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "좌천동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%97%AC%EA%B8%B0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-bxjphxrwsj5h/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:12:29+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%97%AC%EA%B8%B0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-bxjphxrwsj5h/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "뚫어메이트배관1번가",
@@ -2952,7 +5052,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "안락제1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EC%96%B4%EB%A9%94%EC%9D%B4%ED%8A%B8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-eqy4vudrse6u/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:12:39+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EC%96%B4%EB%A9%94%EC%9D%B4%ED%8A%B8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-eqy4vudrse6u/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "전문시공배관1번가",
@@ -2966,7 +5077,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "온천제3동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%A0%84%EB%AC%B8%EC%8B%9C%EA%B3%B5%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-e9ukofghe5dn/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:12:39+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%A0%84%EB%AC%B8%EC%8B%9C%EA%B3%B5%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-e9ukofghe5dn/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "하수구클리어배관1번가",
@@ -2980,7 +5099,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "당감제4동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%ED%95%98%EC%88%98%EA%B5%AC%ED%81%B4%EB%A6%AC%EC%96%B4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-thnmq99nkyt8/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:12:39+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%ED%95%98%EC%88%98%EA%B5%AC%ED%81%B4%EB%A6%AC%EC%96%B4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-thnmq99nkyt8/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "막힘처방배관1번가",
@@ -2994,35 +5124,68 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "초읍동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%B2%98%EB%B0%A9%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-8x2dqqpx41bx/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:12:47+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%B2%98%EB%B0%A9%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-8x2dqqpx41bx/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "설비브라더스배관1번가",
     "provinceKey": "busan",
     "city": "북구",
     "dong": "덕천2동",
-    "reportedReviewCount": 2,
+    "reportedReviewCount": 1,
     "url": "https://www.daangn.com/kr/local-profile/%EC%84%A4%EB%B9%84%EB%B8%8C%EB%9D%BC%EB%8D%94%EC%8A%A4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-ja3cbf9sumdz/",
     "status": "matched",
     "linkSource": "owner-provided-list",
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "덕천제2동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%84%A4%EB%B9%84%EB%B8%8C%EB%9D%BC%EB%8D%94%EC%8A%A4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-ja3cbf9sumdz/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:12:47+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%84%A4%EB%B9%84%EB%B8%8C%EB%9D%BC%EB%8D%94%EC%8A%A4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-ja3cbf9sumdz/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "뚫어대장배관1번가",
     "provinceKey": "busan",
     "city": "북구",
     "dong": "화명2동",
-    "reportedReviewCount": 1,
+    "reportedReviewCount": 2,
     "url": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EC%96%B4%EB%8C%80%EC%9E%A5%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-782s4fg2ca9u/",
     "status": "matched",
     "linkSource": "owner-provided-list",
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "화명제2동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EC%96%B4%EB%8C%80%EC%9E%A5%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-782s4fg2ca9u/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:12:47+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EC%96%B4%EB%8C%80%EC%9E%A5%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-782s4fg2ca9u/",
+      "status": "verified",
+      "reviewCount": 2,
+      "evidence": "후기 2"
+    },
+    "observedReviewCount": 2
   },
   {
     "name": "현장전문배관1번가",
@@ -3036,7 +5199,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "주례제1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%ED%98%84%EC%9E%A5%EC%A0%84%EB%AC%B8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-adcb1pi17r6x/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:12:56+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%ED%98%84%EC%9E%A5%EC%A0%84%EB%AC%B8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-adcb1pi17r6x/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "설비365배관1번가",
@@ -3050,7 +5224,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "다대제1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%84%A4%EB%B9%84365%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-3929mfns3e24/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:12:56+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%84%A4%EB%B9%84365%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-3929mfns3e24/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "청년설비배관1번가",
@@ -3064,7 +5249,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "신평제1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%B2%AD%EB%85%84%EC%84%A4%EB%B9%84%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-dghqi17mvc6x/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:12:56+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%B2%AD%EB%85%84%EC%84%A4%EB%B9%84%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-dghqi17mvc6x/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "막힘수사대배관1번가",
@@ -3078,7 +5274,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "남부민제1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%88%98%EC%82%AC%EB%8C%80%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-xtvbgsxccxsj/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:13:04+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%88%98%EC%82%AC%EB%8C%80%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-xtvbgsxccxsj/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "배수해답배관1번가",
@@ -3092,7 +5299,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "동대신제2동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%ED%95%B4%EB%8B%B5%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-frniwe4pjhqs/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:13:04+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%ED%95%B4%EB%8B%B5%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-frniwe4pjhqs/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "하수구맨배관1번가",
@@ -3106,7 +5324,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "남천제2동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%ED%95%98%EC%88%98%EA%B5%AC%EB%A7%A8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-t3o8h946kh9k/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:13:04+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%ED%95%98%EC%88%98%EA%B5%AC%EB%A7%A8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-t3o8h946kh9k/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "막힌날엔배관1번가",
@@ -3120,7 +5349,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "망미제2동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%8C%EB%82%A0%EC%97%94%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-7f7xxmpfmnrf/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:13:13+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%8C%EB%82%A0%EC%97%94%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-7f7xxmpfmnrf/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "프로설비배관1번가",
@@ -3134,21 +5374,43 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "거제제4동",
-    "suppliedVerification": "지역확인(거제제4동)"
+    "suppliedVerification": "지역확인(거제제4동)",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%ED%94%84%EB%A1%9C%EC%84%A4%EB%B9%84%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-n8j9xeqfnq1s/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:13:13+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%ED%94%84%EB%A1%9C%EC%84%A4%EB%B9%84%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-n8j9xeqfnq1s/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "뚫어뻥보다배관1번가",
     "provinceKey": "busan",
     "city": "연제구",
     "dong": "연산6동",
-    "reportedReviewCount": null,
+    "reportedReviewCount": 1,
     "url": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EC%96%B4%EB%BB%A5%EB%B3%B4%EB%8B%A4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-j489t4gpi6pv/",
     "status": "matched",
     "linkSource": "owner-provided-list",
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "연산제6동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EC%96%B4%EB%BB%A5%EB%B3%B4%EB%8B%A4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-j489t4gpi6pv/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:13:13+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%9A%AB%EC%96%B4%EB%BB%A5%EB%B3%B4%EB%8B%A4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-j489t4gpi6pv/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "정직시공배관1번가",
@@ -3162,7 +5424,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "남항동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%A0%95%EC%A7%81%EC%8B%9C%EA%B3%B5%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-mhcx1avw6mhs/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:13:22+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%A0%95%EC%A7%81%EC%8B%9C%EA%B3%B5%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-mhcx1avw6mhs/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "수도설비배관1번가",
@@ -3176,7 +5446,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "동삼제3동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%88%98%EB%8F%84%EC%84%A4%EB%B9%84%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-cj17apev3p8x/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:13:22+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%88%98%EB%8F%84%EC%84%A4%EB%B9%84%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-cj17apev3p8x/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "잘뚫는집배관1번가",
@@ -3190,7 +5471,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "중앙동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%9E%98%EB%9A%AB%EB%8A%94%EC%A7%91%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-mjaej9evr7d3/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:13:22+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%9E%98%EB%9A%AB%EB%8A%94%EC%A7%91%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-mjaej9evr7d3/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "정석기술배관1번가",
@@ -3204,7 +5493,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "반송제1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%A0%95%EC%84%9D%EA%B8%B0%EC%88%A0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-a31phu9ah21w/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:13:30+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%A0%95%EC%84%9D%EA%B8%B0%EC%88%A0%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-a31phu9ah21w/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "막힘엔역시배관1번가",
@@ -3218,21 +5518,40 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "좌제3동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%97%94%EC%97%AD%EC%8B%9C%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-z7yv484sqc4d/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:13:30+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%97%94%EC%97%AD%EC%8B%9C%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-z7yv484sqc4d/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "제대로뚫는배관1번가",
     "provinceKey": "busan",
     "city": "해운대구",
     "dong": "중2동",
-    "reportedReviewCount": null,
+    "reportedReviewCount": 1,
     "url": "https://www.daangn.com/kr/local-profile/%EC%A0%9C%EB%8C%80%EB%A1%9C%EB%9A%AB%EB%8A%94%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-rbsfv7hz6q4m/",
     "status": "matched",
     "linkSource": "owner-provided-list",
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "중제2동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%A0%9C%EB%8C%80%EB%A1%9C%EB%9A%AB%EB%8A%94%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-rbsfv7hz6q4m/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:13:31+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%A0%9C%EB%8C%80%EB%A1%9C%EB%9A%AB%EB%8A%94%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-rbsfv7hz6q4m/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "참좋은설비배관1번가",
@@ -3246,7 +5565,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "양림동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%B0%B8%EC%A2%8B%EC%9D%80%EC%84%A4%EB%B9%84%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-znhbfsssbovw/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:13:39+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EC%B0%B8%EC%A2%8B%EC%9D%80%EC%84%A4%EB%B9%84%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-znhbfsssbovw/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "바른시공팀배관1번가",
@@ -3260,7 +5587,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "월산4동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%94%EB%A5%B8%EC%8B%9C%EA%B3%B5%ED%8C%80%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-dgz6dpg8yahy/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:13:39+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%94%EB%A5%B8%EC%8B%9C%EA%B3%B5%ED%8C%80%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-dgz6dpg8yahy/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "배수의달인배관1번가",
@@ -3274,7 +5612,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "지산1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%EC%9D%98%EB%8B%AC%EC%9D%B8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-27wj9frn1rkd/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:13:39+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%EC%9D%98%EB%8B%AC%EC%9D%B8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-27wj9frn1rkd/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "하수구베테랑배관1번가",
@@ -3288,7 +5634,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "가양1동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%ED%95%98%EC%88%98%EA%B5%AC%EB%B2%A0%ED%85%8C%EB%9E%91%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-x26ez2gynffx/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:13:48+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%ED%95%98%EC%88%98%EA%B5%AC%EB%B2%A0%ED%85%8C%EB%9E%91%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-x26ez2gynffx/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "막힘잡는손배관1번가",
@@ -3302,7 +5659,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "신인동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%9E%A1%EB%8A%94%EC%86%90%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-pubfcmr6t1uz/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:13:48+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%A7%89%ED%9E%98%EC%9E%A1%EB%8A%94%EC%86%90%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-pubfcmr6t1uz/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "배관지킴이배관1번가",
@@ -3316,7 +5681,15 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "홍도동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EA%B4%80%EC%A7%80%ED%82%B4%EC%9D%B4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-5wx2i92g31qs/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:13:48+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EA%B4%80%EC%A7%80%ED%82%B4%EC%9D%B4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-5wx2i92g31qs/",
+      "status": "count_not_displayed"
+    }
   },
   {
     "name": "하수구해결단배관1번가",
@@ -3330,7 +5703,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "중앙동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%ED%95%98%EC%88%98%EA%B5%AC%ED%95%B4%EA%B2%B0%EB%8B%A8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-jhzgr427s2g8/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:13:55+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%ED%95%98%EC%88%98%EA%B5%AC%ED%95%B4%EA%B2%B0%EB%8B%A8%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-jhzgr427s2g8/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   },
   {
     "name": "하수구전문팀배관1번가",
@@ -3344,7 +5728,18 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "용두동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%ED%95%98%EC%88%98%EA%B5%AC%EC%A0%84%EB%AC%B8%ED%8C%80%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-axqx4auo5yh9/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:13:55+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%ED%95%98%EC%88%98%EA%B5%AC%EC%A0%84%EB%AC%B8%ED%8C%80%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-axqx4auo5yh9/",
+      "status": "verified",
+      "reviewCount": 2,
+      "evidence": "후기 2"
+    },
+    "observedReviewCount": 2
   },
   {
     "name": "배수파트너스배관1번가",
@@ -3358,6 +5753,17 @@
     "mappingSource": "owner-provided-list",
     "suppliedOn": "2026-12-01",
     "suppliedDong": "모충동",
-    "suppliedVerification": "일치"
+    "suppliedVerification": "일치",
+    "reviewCountCheck": {
+      "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%ED%8C%8C%ED%8A%B8%EB%84%88%EC%8A%A4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-1vtwpm5w7gxb/",
+      "method": "direct-public-page",
+      "checkedAt": "2026-12-01T15:13:55+00:00",
+      "httpStatus": 200,
+      "resolvedUrl": "https://www.daangn.com/kr/local-profile/%EB%B0%B0%EC%88%98%ED%8C%8C%ED%8A%B8%EB%84%88%EC%8A%A4%EB%B0%B0%EA%B4%801%EB%B2%88%EA%B0%80-1vtwpm5w7gxb/",
+      "status": "verified",
+      "reviewCount": 1,
+      "evidence": "후기 1"
+    },
+    "observedReviewCount": 1
   }
 ]
