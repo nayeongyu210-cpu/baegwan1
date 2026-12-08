@@ -69,6 +69,10 @@
     {
       "source": "/sitemap-cases.xml",
       "destination": "/api/region?kind=sitemap&section=cases"
+    },
+    {
+      "source": "/sitemap-services.xml",
+      "destination": "/api/region?kind=sitemap&section=services"
     }
   ]
 }
