@@ -1,5 +1,6 @@
 const {data,regions,parseRoute,render,renderGuide,buildingGuideFeedItem,directory,sitemapPaths,sitemapGroups,urlPath,origin,getTemplate,services,guides}=require('../lib/region-pages.cjs');
 const contentPages=require('../lib/content-pages.cjs');
+const workPhotos=require('../lib/work-photos.cjs');
 const areaAliases=require('../lib/area-aliases.cjs').buildIndex(data.regions);
 const xml=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[c]));
 module.exports=(req,res)=>{
@@ -22,16 +23,32 @@ module.exports=(req,res)=>{
  }
  if(kind==='rss'){
   const item=buildingGuideFeedItem();
+  const recentCases=[...workPhotos.regionalCases].sort((a,b)=>String(b.workDate||'').localeCompare(String(a.workDate||''))).slice(0,50);
+  const caseItems=recentCases.map(c=>{
+   const link=`${origin}/workcases/${c.id}`;
+   const title=workPhotos.title(c,c.fullRegion);
+   const pubDate=c.workDate?new Date(c.workDate+'T09:00:00+09:00').toUTCString():new Date().toUTCString();
+   const desc=`<p>${xml(c.workSummary)}</p><p>공간 유형: ${xml(c.building)} · 원인: ${xml(c.cause)} · 시공: ${xml(c.action)} · 결과: ${xml(c.result)}</p>`;
+   return `    <item>
+      <title>${xml(title)}</title>
+      <link>${xml(link)}</link>
+      <guid isPermaLink="true">${xml(link)}</guid>
+      <pubDate>${xml(pubDate)}</pubDate>
+      <description>${xml(desc)}</description>
+    </item>`;
+  }).join('\n');
   res.setHeader('Content-Type','application/rss+xml; charset=utf-8');
   res.setHeader('Cache-Control','public, max-age=0, s-maxage=3600');
   return res.end(`<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>배관1번가 배관 안내</title>
+    <title>배관1번가 전국 현장 작업사례 및 배관 안내</title>
     <link>${origin}/</link>
-    <description>배관1번가에서 발행한 배관 안내 글입니다.</description>
+    <description>배관1번가 365일 24시 하수구막힘·싱크대막힘·변기막힘·고압세척·누수탐지 전국 현장 작업사례 및 배관 안내입니다.</description>
     <language>ko-KR</language>
+    <lastBuildDate>${xml(new Date().toUTCString())}</lastBuildDate>
     <atom:link href="${origin}/rss.xml" rel="self" type="application/rss+xml"/>
+${caseItems}
     <item>
       <title>${xml(item.title)}</title>
       <link>${xml(item.url)}</link>
