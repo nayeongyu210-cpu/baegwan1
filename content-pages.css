@@ -45,3 +45,13 @@
 
 .daangn-review-excerpts{margin:14px 0 18px}.daangn-review-excerpts h3{font-size:18px;margin:0 0 10px}.daangn-excerpt-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.daangn-excerpt{padding:12px;border:1px solid #d9e1ef;border-radius:12px;background:#fff;min-width:0}.daangn-excerpt h4{font-size:14px;margin:0 0 4px;line-height:1.5}.daangn-excerpt .daangn-excerpt-meta{font-size:12px;color:#526078;line-height:1.5;margin:4px 0}.daangn-excerpt blockquote{font-size:14px;line-height:1.65;margin:8px 0;padding:0 0 0 9px;border-left:3px solid #ff8a3d;overflow-wrap:anywhere}.daangn-excerpt>a{font-size:13px;color:#174ea6;text-decoration:underline}@media(max-width:760px){.daangn-excerpt-grid{grid-template-columns:1fr}.daangn-excerpt{padding:10px}.daangn-review-excerpts h3{font-size:16px}}
 
+/* 4-step process cards & equipment lineup */
+.step-grid-4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:16px}
+.equip-grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
+.step-card{padding:18px;border:1px solid #d9e4f5;border-radius:16px;background:#f8fbff;min-width:0}
+.step-badge{display:inline-flex;align-items:center;justify-content:center;min-width:28px;height:24px;padding:0 8px;border-radius:999px;background:#e6f0ff;color:#173e83;font-size:12px;font-weight:800;margin-bottom:8px}
+.step-card h3{margin:0 0 8px;font-size:16px;line-height:1.4;color:#172033}
+.step-card p{margin:0;font-size:14.5px;line-height:1.65;color:#526078}
+@media(max-width:960px){.step-grid-4,.equip-grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.step-grid-4,.equip-grid-3{grid-template-columns:1fr}}
+
