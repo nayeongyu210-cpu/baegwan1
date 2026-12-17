@@ -206,3 +206,6 @@ body{padding-bottom:116px}
  .hero-actions .btn{font-size:13px}.hero .phone-cta strong{font-size:14px}
  .sticky-consult strong{font-size:14px}.sticky-consult small{font-size:11px}
 }
+
+/* Explicitly distinguish the kitchen sink starting price without changing the promise card layout. */
+.price-promise .price-secondary{margin:3px 0 0;font-weight:700;font-size:clamp(12px,1.5vw,17px);line-height:1.45;color:var(--blue);white-space:normal;overflow-wrap:normal}
