@@ -89,8 +89,8 @@
     "regionKey": "gyeonggi/수원시-장안구",
     "provinceKey": "gyeonggi",
     "cityKey": "gyeonggi/수원시-장안구",
-    "fullRegion": "경기 수원시 장안구 수원시 장안구",
-    "shortLoc": "수원시 장안구 수원시 장안구",
+    "fullRegion": "경기 수원시 장안구",
+    "shortLoc": "수원시 장안구",
     "image": "/images/regional-cases/case-280.jpg",
     "building": "아파트 주방",
     "service": "sink",
@@ -98,7 +98,7 @@
     "action": "트랩 내부 유지방 제거 후 하부 배관 전동 스케일링 진행",
     "result": "싱크볼 가득 통수 테스트 정상 통과 확인",
     "workDate": "2026-12-19",
-    "workSummary": "경기 수원시 장안구 수원시 장안구 아파트 주방 현장에서 싱크대 트랩과 하부 배관 내 굳은 기름 슬러지 침전으로 역류 증상으로 긴급 출동해 트랩 내부 유지방 제거 후 하부 배관 전동 스케일링 진행 작업을 진행했으며, 싱크볼 가득 통수 테스트 정상 통과 확인.",
+    "workSummary": "경기 수원시 장안구 아파트 주방 현장에서 싱크대 트랩과 하부 배관 내 굳은 기름 슬러지 침전으로 역류 증상으로 긴급 출동해 트랩 내부 유지방 제거 후 하부 배관 전동 스케일링 진행 작업을 진행했으며, 싱크볼 가득 통수 테스트 정상 통과 확인.",
     "workDateSource": "regional-verified"
   },
   {
@@ -208,8 +208,8 @@
     "regionKey": "incheon/제물포구",
     "provinceKey": "incheon",
     "cityKey": "incheon/제물포구",
-    "fullRegion": "인천 제물포구 제물포구",
-    "shortLoc": "제물포구 제물포구",
+    "fullRegion": "인천 제물포구",
+    "shortLoc": "제물포구",
     "image": "/images/regional-cases/case-287.jpg",
     "building": "아파트 베란다",
     "service": "drain",
@@ -217,7 +217,7 @@
     "action": "트랩 내부 낙엽 제거 후 습식 석션 장비로 배수관 잔여물 흡입",
     "result": "베란다 바닥 물 고임 해소 및 배수 정상 확인",
     "workDate": "2026-12-19",
-    "workSummary": "인천 제물포구 제물포구 아파트 베란다 현장에서 베란다 배수구 내 낙엽·토사 유입으로 우수 배수 정체 증상으로 긴급 출동해 트랩 내부 낙엽 제거 후 습식 석션 장비로 배수관 잔여물 흡입 작업을 진행했으며, 베란다 바닥 물 고임 해소 및 배수 정상 확인.",
+    "workSummary": "인천 제물포구 아파트 베란다 현장에서 베란다 배수구 내 낙엽·토사 유입으로 우수 배수 정체 증상으로 긴급 출동해 트랩 내부 낙엽 제거 후 습식 석션 장비로 배수관 잔여물 흡입 작업을 진행했으며, 베란다 바닥 물 고임 해소 및 배수 정상 확인.",
     "workDateSource": "regional-verified"
   },
   {

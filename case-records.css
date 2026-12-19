@@ -1,0 +1,45 @@
+/* Location-specific records and workcase details */
+.local-hours strong{font-size:clamp(18px,2vw,25px);color:var(--blue);white-space:nowrap}
+.local-records,.case-record{word-break:keep-all;overflow-wrap:anywhere}
+.local-job,.local-consult{display:grid;gap:20px}
+.local-job{grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:clamp(24px,3vw,40px);padding:clamp(20px,3vw,36px);align-items:start}
+.local-job+.local-job{margin-top:24px}
+.local-job-media{display:grid;gap:12px;align-self:center}
+.local-job-media figure,.case-record .case-photos figure{margin:0;min-width:0;overflow:hidden;border-radius:15px;background:var(--soft)}
+.local-job-media img,.case-record .case-photos figure img{display:block;width:100%;height:auto;max-height:640px;object-fit:contain;aspect-ratio:auto}
+.local-job-media img{aspect-ratio:1}
+.local-job-media figcaption,.case-record .case-photos figcaption{position:static;height:auto;padding:9px 12px;color:#45576e;text-align:center;font-size:14px;line-height:1.5}
+.case-record .case-photos{display:grid;height:auto;grid-template-columns:minmax(0,1fr);max-width:640px;margin:0 auto;gap:15px}
+.case-record .case-photos.case-photos-pair{max-width:none;grid-template-columns:repeat(2,minmax(0,1fr))}
+.case-record .case-date,.local-job .case-date{color:#506781;font-size:14px;line-height:1.6;margin:0 0 8px}
+.local-job-copy h3{font-size:clamp(21px,2vw,26px);line-height:1.35;letter-spacing:-.035em;margin:0 0 16px}
+.local-job-copy h3 a{color:var(--ink);text-decoration:none}
+.case-facts{margin:0;font-size:16px;line-height:1.65;text-align:left}
+.case-facts>div{display:grid;grid-template-columns:10em minmax(0,1fr);gap:16px;padding:13px 0;border-top:1px solid var(--line)}
+.case-facts dt{font-weight:700;color:var(--ink)}
+.case-facts dd{margin:0;color:#405269}
+.case-result{display:block;margin-top:5px;color:#215996}
+.case-facts-compact{font-size:15px}
+.case-facts-compact>div{padding:10px 0;grid-template-columns:9em minmax(0,1fr)}
+.local-consult{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.local-consult article{padding:24px}
+.local-consult h3{font-size:19px;color:var(--blue);margin:0 0 10px}
+.local-consult p{font-size:16px;line-height:1.7;margin:0;color:#405269}
+.record-link{display:inline-block;color:#1058c8;font-size:16px;line-height:1.5;font-weight:700;padding:9px 0;margin-top:8px;text-decoration:underline;text-underline-offset:4px}
+.local-blog{display:block;width:fit-content;margin-top:18px}
+@media(max-width:900px){
+ .local-job{grid-template-columns:minmax(0,1fr)}
+ .local-job-media{width:100%;max-width:460px;justify-self:center}
+ .local-consult{grid-template-columns:1fr 1fr}
+ .local-consult article:last-child:nth-child(odd){grid-column:1/-1}
+}
+@media(max-width:640px){
+ .local-job,.local-consult article{padding:17px}
+ .local-job{gap:17px}
+ .local-consult,.case-record .case-photos.case-photos-pair{grid-template-columns:minmax(0,1fr);gap:12px}
+ .local-consult h3{font-size:17px;margin-bottom:5px}
+ .case-facts,.local-consult p,.record-link{font-size:15px}
+ .case-facts>div{grid-template-columns:1fr;gap:3px;padding:10px 0}
+ .case-facts dt{font-size:14px}
+ .local-hours .counter-label{font-size:12px}
+}

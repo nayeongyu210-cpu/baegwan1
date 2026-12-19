@@ -28,9 +28,18 @@ test('service, article, about and example pages preserve entity and canonical',(
   if(route==='/about')assert(h.includes('블로그 전용 상담번호는 070-4506-9113'));
  }
 });
-test('all local case selections ordered by true geographic scope',()=>{
- const tier={local:0,city:1,province:2,other:3,general:4};
- for(const reg of r.data.regions){let cases=w.select(reg.key,'drain');assert(cases.length);let ranks=cases.map(p=>tier[w.scope(p,reg.key)]);assert(ranks.every((value,i)=>!i||ranks[i-1]<=value),reg.key);assert.equal(new Set(cases.map(x=>x.id)).size,cases.length);}
+test('local selections never borrow cases from other towns or services',()=>{
+ for(const reg of r.data.regions){
+  const cases=w.select(reg.key,'drain');
+  assert(cases.every(p=>w.scope(p,reg.key)==='local'&&p.service==='drain'),reg.key);
+  assert.equal(new Set(cases.map(x=>x.id)).size,cases.length);
+  if(reg.kind==='town'||reg.kind==='life'){
+   assert.deepEqual(w.select(reg.key).map(p=>p.id).sort(),w.regionalCases.filter(p=>p.regionKey===reg.key).map(p=>p.id).sort());
+  }
+ }
+ assert.equal(w.select('gyeonggi/수원시-팔달구/인계동','toilet').length,0);
+ assert.equal(w.select('seoul/강남구/개포동','toilet').length,0);
+ assert(w.select('jeonbuk/전주시-덕진구/만성동','toilet').some(p=>p.id==='case-132'));
 });
 test('unknown-location photos do not get invented region names or location queries',()=>{
  const p=w.photos.find(p=>!p.regionKey);const h=w.card(p,{location:'가짜지역테스트',regionKey:keys[0]});assert(h.includes('지역 미특정'));assert(!h.includes('가짜지역테스트'));assert(!h.includes('?region='));
