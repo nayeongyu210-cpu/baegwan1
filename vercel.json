@@ -11,6 +11,18 @@
       "destination": "/api/region?kind=content&contentPath=about"
     },
     {
+      "source": "/contact",
+      "destination": "/api/region?kind=content&contentPath=contact"
+    },
+    {
+      "source": "/faq",
+      "destination": "/api/region?kind=content&contentPath=faq"
+    },
+    {
+      "source": "/privacy",
+      "destination": "/api/region?kind=content&contentPath=privacy"
+    },
+    {
       "source": "/regions",
       "destination": "/api/region"
     },

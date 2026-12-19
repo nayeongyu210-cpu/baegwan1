@@ -52,3 +52,24 @@ test('llms metadata count, blog, actual service prices and no invented phone',()
  let actual='';api({query:{kind:'llms'}},{setHeader(){},end(v){actual=v;}});assert.equal(actual,s);
 });
 console.log('REGIONS',r.data.regions.length,'SERVICES',r.sitemapGroups().services.length,'CASES',r.sitemapGroups().cases.length);
+
+test('audit pages are linked, use valid canonicals and structured data, and preserve privacy preference',()=>{
+ const template=r.getTemplate();
+ const render=route=>c.render(route,{template,services:r.services,origin:r.origin});
+ for(const route of ['/contact','/faq','/privacy']){
+  const h=render(route);assert(h,route);assert(h.includes('rel="canonical" href="'+r.origin+route+'"'));
+  assert(template.includes('href="'+route+'"'));assert(r.sitemapGroups().core.includes(route));
+  assert(c.llms(r.origin,r.data.regions.length).includes(r.origin+route));
+  const biz=schema(h).find(v=>v['@id']===identity.businessId);
+  assert.equal(biz.logo,r.origin+'/images/baegwan1-share-logo.jpg');assert(!biz.address);assert(!biz.taxID);
+  const rw=require('../vercel.json').rewrites.find(v=>v.source===route);assert(rw);assert(rw.destination.endsWith('contentPath='+route.slice(1)));
+ }
+ const faq=render('/faq');const questions=schema(faq).find(v=>v['@type']==='FAQPage').mainEntity;
+ assert.equal(questions.length,6);for(const q of questions){assert(faq.includes(q.name));assert(faq.includes(q.acceptedAnswer.text));}
+ const contact=render('/contact');assert(contact.includes('tel:07045069113'));assert(contact.includes('tel:05078781196'));assert(contact.includes('https://open.kakao.com/o/sn91CIXi'));
+ const policy=render('/privacy');assert(policy.includes('작업·상담 종료 및 사후처리 완료 후'));assert(policy.includes('외부 협력업체에 제공하지 않습니다'));assert(policy.includes('개인정보처리방침'));
+ for(const route of ['/guide/sink-grease','/workcases/case-235','/workcases/photo-01']){
+  const h=render(route);assert(h.includes('작성: <a href="/about">배관1번가 운영팀'));assert.equal(schema(h).find(v=>v['@type']==='Article').author.name,'배관1번가 운영팀');
+ }
+ assert(r.render(r.regions.get(keys[0]),'drain').includes('href="/privacy"'));
+});
