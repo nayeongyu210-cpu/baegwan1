@@ -7,7 +7,7 @@ module.exports=(req,res)=>{
  res.setHeader('X-Content-Type-Options','nosniff');
  const q=req.query||{};const kind=String(q.kind||'');
  if(kind==='llms'){
-  res.setHeader('Content-Type','text/plain; charset=utf-8');res.setHeader('Cache-Control','public, max-age=0, s-maxage=3600');return res.end(contentPages.llms(origin));
+  res.setHeader('Content-Type','text/plain; charset=utf-8');res.setHeader('Cache-Control','public, max-age=0, s-maxage=3600');return res.end(contentPages.llms(origin,data.regions.length));
  }
  if(kind==='content'){
   res.setHeader('Content-Type','text/html; charset=utf-8');res.setHeader('Cache-Control','public, max-age=0, s-maxage=3600');
