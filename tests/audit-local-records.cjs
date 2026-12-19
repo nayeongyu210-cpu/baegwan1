@@ -68,6 +68,19 @@ function auditCases(html, region, service) {
   assert.equal((cases.match(/data-case-scope="local"/g)||[]).length,local.length,'Wrong local count');
   assert.equal((cases.match(/data-case-scope="company"/g)||[]).length,6-local.length,'Wrong company count');
   assert.equal(cases.includes('id="company-photo-heading">배관1번가 작업사진'),local.length<6);
+  const areas = [...cases.matchAll(/class="work-area area-(site|choice)"[^>]*><span>작업지역<\/span><strong>([^<]+)<\/strong>/g)];
+  assert.equal(areas.length, 6, 'One location for each card');
+  assert.equal(cases.includes('배관1번가 지역 실적'),local.length>0);
+  assert.equal(cases.includes('작업지역은 현재 선택한 지역입니다.'),local.length<6);
+  assert.equal((cases.match(/href="#region" class="work-area area-choice"/g)||[]).length,6-local.length);
+  if(local.length<6)assert(html.includes('id="region"'));
+  for(const [index, [,kind,label]] of areas.entries()){
+    const job=selected[index];
+    assert.equal(kind,job.regionKey?'site':'choice');
+    assert.equal(label,photos.workArea(job.regionKey?pages.regions.get(job.regionKey):region));
+    assert(!/직할|undefined|세종 세종시/.test(label),label);
+    if(region.kind==='town'||region.kind==='life')assert(label.includes(region.name),label);
+  }
   assert(!/참고|예시/.test(cases),'Unexpected placeholder copy');
   const caseLinks = new Set(Array.from(cases.matchAll(/href="\/workcases\/([^"]+)"/g), m => m[1]));
   assert.deepEqual(caseLinks, new Set(ids), 'Case links do not match visible records');

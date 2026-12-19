@@ -9,7 +9,7 @@ for(const r of samples)for(const service of ['',...Object.keys(m.services)]){
   if(service)assert(title.includes(m.services[service].name));
   assert.equal((html.match(/<h1>/g)||[]).length,1);
   assert(html.includes('<link rel="canonical" href="'+m.origin+m.urlPath(r,service)+'">'));
-  assert(html.includes('/design-v3.css?v=13')&&html.includes('/case-records.css?v=2'));
+  assert(html.includes('/design-v3.css?v=13')&&html.includes('/case-records.css?v=3'));
   assert(!html.includes('undefined'));
   const faq=html.match(/<section id="faq"[\s\S]*?<\/section>/)[0];
   const questions=[...faq.matchAll(/<summary>(.*?)<\/summary>/g)].map(x=>x[1]);

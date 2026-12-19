@@ -49,8 +49,16 @@
 .company-gallery .section-heading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px 14px}
 .company-gallery .record-link{margin:0;font-size:15px}
 .company-photo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-.company-photo{min-width:0;overflow:hidden}
-.company-photo>a{display:flex;flex-direction:column;height:100%;color:var(--ink);text-decoration:none}
+.company-photo{min-width:0;overflow:hidden;display:flex;flex-direction:column}
+.company-photo-detail{display:flex;flex-direction:column;flex:1;color:var(--ink);text-decoration:none}
+.company-gallery .section-heading{margin-bottom:5px}
+.company-gallery .work-area-note{font-size:15px;line-height:1.6;color:#506781;margin:0 0 20px}
+.work-area{display:flex;align-items:center;gap:6px 12px;flex-wrap:wrap;line-height:1.45;text-decoration:none;background:#eef5ff;padding:13px 18px}
+.work-area span{font-size:13px;font-weight:600;color:#465a74;white-space:nowrap}
+.work-area strong{font-size:16px;letter-spacing:-.03em;color:#104eac;overflow-wrap:anywhere}
+.area-site{margin:0 0 14px;border-radius:10px}
+.area-choice:hover strong{text-decoration:underline;text-underline-offset:3px}
+.area-choice:after{content:'';width:7px;height:7px;border-left:2px solid #1058c8;border-top:2px solid #1058c8;transform:rotate(45deg);margin-left:auto;flex-shrink:0}
 .company-photo>a:focus-visible{outline:3px solid var(--blue);outline-offset:-4px}
 .company-photo img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain;background:var(--soft)}
 .company-photo-copy{display:flex;flex:1;flex-direction:column;align-items:flex-start;padding:18px;gap:9px}
@@ -62,6 +70,12 @@
  .company-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 }
 @media(max-width:640px){
+ .company-gallery .work-area-note{font-size:14px;margin-bottom:14px}
+ .work-area{gap:3px 8px;padding:10px 12px}
+ .work-area strong{font-size:14px}
+ .area-choice{display:grid;grid-template-columns:minmax(0,1fr) auto;align-content:start}
+ .area-choice strong{grid-column:1/-1}
+ .area-choice:after{grid-column:2;grid-row:1}
  .company-gallery .section-heading h2{font-size:22px}
  .company-gallery .record-link{font-size:13px}
  .company-photo-grid{gap:12px}
