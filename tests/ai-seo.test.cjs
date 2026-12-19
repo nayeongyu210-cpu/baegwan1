@@ -65,11 +65,54 @@ test('audit pages are linked, use valid canonicals and structured data, and pres
   const rw=require('../vercel.json').rewrites.find(v=>v.source===route);assert(rw);assert(rw.destination.endsWith('contentPath='+route.slice(1)));
  }
  const faq=render('/faq');const questions=schema(faq).find(v=>v['@type']==='FAQPage').mainEntity;
- assert.equal(questions.length,6);for(const q of questions){assert(faq.includes(q.name));assert(faq.includes(q.acceptedAnswer.text));}
+ assert.equal(questions.length,50);for(const q of questions){assert(faq.includes(q.name));assert(faq.includes(q.acceptedAnswer.text));}
  const contact=render('/contact');assert(contact.includes('tel:07045069113'));assert(contact.includes('tel:05078781196'));assert(contact.includes('https://open.kakao.com/o/sn91CIXi'));
  const policy=render('/privacy');assert(policy.includes('작업·상담 종료 및 사후처리 완료 후'));assert(policy.includes('외부 협력업체에 제공하지 않습니다'));assert(policy.includes('개인정보처리방침'));
  for(const route of ['/guide/sink-grease','/workcases/case-235','/workcases/photo-01']){
   const h=render(route);assert(h.includes('작성: <a href="/about">배관1번가 운영팀'));assert.equal(schema(h).find(v=>v['@type']==='Article').author.name,'배관1번가 운영팀');
  }
  assert(r.render(r.regions.get(keys[0]),'drain').includes('href="/privacy"'));
+});
+
+test('all 50 answers agree on homepage, FAQ route, JSON-LD and AI text; local pages keep their own questions',()=>{
+ const faq=require('../lib/faq.cjs');
+ const home=r.getTemplate();
+ let page='',llms='';
+ api({query:{kind:'content',contentPath:'faq'}},{setHeader(){},end(text){page=text;}});
+ api({query:{kind:'llms'}},{setHeader(){},end(text){llms=text;}});
+ assert.equal(faq.entries.length,50);
+ assert.equal(new Set(faq.entries.map(item=>item.question)).size,50);
+ assert.equal(new Set(faq.entries.map(item=>item.answer)).size,50);
+ assert.equal(faq.syncHome(home),home,'Run node lib/faq.cjs to refresh index.html');
+ const routes=new Set(r.sitemapGroups().core);
+ for(const item of faq.entries){
+  assert(item.answer.length>40 && item.question.endsWith('?'));
+  assert(llms.includes('- Q. '+item.question+'\n  A. '+item.answer));
+  if(item.url?.startsWith('/')){
+   const [path,hash]=item.url.split('#');assert(routes.has(path),path);
+   if(hash)assert(home.includes('id="'+hash+'"'));
+  }
+ }
+ assert.equal((llms.match(/^- Q\. /gm)||[]).length,50);
+ for(const html of [home,page]){
+  const pages=schema(html).filter(obj=>obj['@type']==='FAQPage');
+  assert.equal(pages.length,1);assert.deepEqual(pages[0].mainEntity,faq.mainEntity);
+  const visible=[...html.matchAll(/<details data-category="([^"]+)"><summary>([^<]+)<\/summary><p>([^<]+)<\/p>/g)];
+  assert.equal(visible.length,50);
+  visible.forEach(([,key,q,a],index)=>{
+   assert.equal(key,faq.entries[index].topic);
+   assert.equal(q,pages[0].mainEntity[index].name);
+   assert.equal(a,pages[0].mainEntity[index].acceptedAnswer.text);
+  });
+  assert.equal((html.match(/<button type="button" data-topic=/g)||[]).length,faq.groups.length+1);
+  assert(html.includes('src="/faq-v1.js"') && html.includes('href="/faq-v1.css"'));
+ }
+ assert(page.includes('data-start="all"'));assert(home.includes('data-start="visit"'));
+ for(const key of keys){
+  const html=r.render(r.regions.get(key),'sink');
+  assert(!html.includes('data-category=') && !html.includes('faq-v1.js'));
+  const local=schema(html).filter(obj=>obj['@type']==='FAQPage');
+  assert.equal(local.length,1);assert(local[0].mainEntity.length>0 && local[0].mainEntity.length<50);
+  assert(html.includes('href="/faq"'));
+ }
 });
