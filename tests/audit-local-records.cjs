@@ -54,20 +54,36 @@ function auditDocument(html, route) {
 }
 
 function auditCases(html, region, service) {
-  const selected = photos.select(region.key, service);
+  const local = photos.select(region.key, service);
+  const selected = photos.gallery(region.key, service);
+  assert.equal(selected.length,6,'Expected six cards');
+  assert.deepEqual(selected.slice(0,local.length),local,'Local records must come first');
+  assert.equal(new Set(selected.map(item=>item.image)).size,6,'Duplicate pictures');
   const ids = Array.from(html.matchAll(/\bdata-photo-id="([^"]+)"/g), m => m[1]);
   assert.deepEqual(ids, selected.map(p => p.id), 'Wrong case list or order');
   assert.equal(new Set(ids).size, ids.length, 'Duplicate case');
   const cases = html.match(/<section id="cases"[^>]*>([\s\S]*?)<\/section>/)?.[1];
   assert(cases, 'Missing case section');
+  assert(html.includes('href="#cases">작업사진')&&html.includes('href="/workcases/previous"'),'Gallery navigation');
+  assert.equal((cases.match(/data-case-scope="local"/g)||[]).length,local.length,'Wrong local count');
+  assert.equal((cases.match(/data-case-scope="company"/g)||[]).length,6-local.length,'Wrong company count');
+  assert.equal(cases.includes('id="company-photo-heading">배관1번가 작업사진'),local.length<6);
+  assert(!/참고|예시/.test(cases),'Unexpected placeholder copy');
   const caseLinks = new Set(Array.from(cases.matchAll(/href="\/workcases\/([^"]+)"/g), m => m[1]));
   assert.deepEqual(caseLinks, new Set(ids), 'Case links do not match visible records');
   for (const id of ids) {
     const item = photos.byId.get(id);
     const source = pages.regions.get(item?.regionKey);
-    assert(source && detailPaths.has('/workcases/' + id), 'Unknown case or source area ' + id);
+    assert(item && detailPaths.has('/workcases/' + id), 'Unknown case ' + id);
     assert(cases.includes('data-photo-id="' + id + '"'), 'Case outside #cases');
     assert(photos.images(item).some(src => cases.includes('src="' + src + '"')), 'Missing image ' + id);
+    if(!item.regionKey){
+      assert(photos.photos.includes(item)&&!item.fullRegion&&!item.shortLoc);
+      assert(cases.includes('data-photo-id="'+id+'" data-case-scope="company"'));
+      if(service && item.service!==service)assert(service==='thaw'&&['photo-12','photo-19'].includes(id));
+      continue;
+    }
+    assert(source && cases.includes('data-photo-id="'+id+'" data-case-scope="local"'));
     if (service) assert.equal(item.service, service, id);
     if (region.kind === 'town' || region.kind === 'life') {
       assert.equal(item.regionKey, region.key, id);
