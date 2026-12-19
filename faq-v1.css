@@ -24,3 +24,25 @@
   .faq-topics button{padding:7px 11px;font-size:14px;min-height:40px}
   .faq-list .faq-guide{font-size:14px}
 }
+/* This stylesheet is loaded only by the homepage and the standalone FAQ. */
+.content-main:has(>.faq-list){padding-top:clamp(24px,3vw,44px)}
+.content-main:has(>.faq-list) .content-breadcrumb{margin-bottom:22px}
+.content-main:has(>.faq-list) .content-intro{margin-bottom:18px}
+.content-main:has(>.faq-list) .content-date{font-size:15px;color:#51647e}
+.faq-filter{container:faqControls / inline-size;min-width:0}
+.faq-layout .faq-topics button{padding-inline:12px}
+@container faqControls (max-width: 735px){
+  .faq-topics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+  .faq-topics button,.faq-layout .faq-topics button{padding-inline:2px;white-space:nowrap}
+}
+@container faqControls (min-width: 693px) and (max-width: 735px){
+  .faq-layout .faq-topics{display:flex;gap:6px}
+  .faq-layout .faq-topics button{padding-inline:10px;flex-grow:1}
+}
+@container faqControls (max-width: 355px){
+  .faq-topics{gap:5px}
+  .faq-topics button{font-size:13px;letter-spacing:-.025em}
+}
+@container faqControls (max-width: 292px){
+  .faq-topics{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
