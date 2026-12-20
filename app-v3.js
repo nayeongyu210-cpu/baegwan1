@@ -11,7 +11,7 @@ function fill(el,label,items){el.replaceChildren(new Option(label,''),...items.m
 fill(province,'시·도',Object.keys(areas));
 function updateRegionDial(){const ready=province.value&&city.value&&dong.value;$('#regionDial').hidden=!ready;if(ready)$('#regionDial').textContent=dong.value+' 방문 일정 상담'}
 province.addEventListener('change',()=>{fill(city,'시·군·구',Object.keys(areas[province.value]||{}));fill(dong,'읍·면·동',[]);regionMessage.textContent='시·군·구를 선택해 주세요';updateRegionDial();syncPins()});
-city.addEventListener('change',()=>{fill(dong,'읍·면·동',areas[province.value]?.[city.value]||[]);regionMessage.textContent='읍·면·동을 선택해 주세요';updateRegionDial()});
+city.addEventListener('change',()=>{fill(dong,'읍·면·동',areas[province.value]?.[city.value]||[]);regionMessage.textContent='읍·면·동이나 신도시·생활권을 선택해 주세요';updateRegionDial()});
 dong.addEventListener('change',()=>{regionMessage.textContent=[province.value,city.value,dong.value].filter(Boolean).join(' ')+' · 선택 완료';updateRegionDial()});
 function regionCall(){if(province.value&&city.value&&dong.value)callNow()}
 const groups={'서울특별시':'서울특별시','인천광역시':'서울특별시','경기도':'서울특별시','강원특별자치도':'강원특별자치도','충청남도':'충청남도','충청북도':'충청남도','대전광역시':'충청남도','세종특별자치시':'충청남도','전북특별자치도':'전북특별자치도','전남광주통합특별시':'전북특별자치도','광주광역시':'전북특별자치도','전라남도':'전북특별자치도','경상북도':'경상북도','대구광역시':'경상북도','경상남도':'경상남도','부산광역시':'경상남도','울산광역시':'경상남도'};

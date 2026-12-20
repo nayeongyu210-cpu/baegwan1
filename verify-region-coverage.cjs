@@ -16,8 +16,8 @@ for(const [p,cities] of Object.entries(m.selector))for(const [city,names] of Obj
 }
 for(const n of ['전주신시가지','서부신시가지','신시가지']){
  const res=run({path:'jeonbuk/전주시-완산구/'+n})
- assert.equal(res.statusCode,308)
- assert.equal(d(res.Location),'/regions/jeonbuk/전주시-완산구/효자동')
+ assert.equal(res.statusCode,200)
+ assert.equal(d(res.body.match(/rel="canonical" href="([^"]+)"/)[1]),m.origin+'/regions/jeonbuk/전주시-완산구/'+n)
 }
 const groups=m.sitemapGroups(),pages=new Set(Object.values(groups).flat().filter(p=>p.startsWith('/regions')).map(d)),links=new Map(),titles=new Set(),desc=new Set()
 for(const section in groups)assert.deepEqual([...run({kind:'sitemap',section}).body.matchAll(/<loc>(.*?)<\/loc>/g)].map(x=>x[1]),groups[section].map(p=>m.origin+p))

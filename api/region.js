@@ -1,7 +1,7 @@
 const {data,regions,parseRoute,render,renderGuide,buildingGuideFeedItem,directory,sitemapPaths,sitemapGroups,urlPath,origin,getTemplate,services,guides}=require('../lib/region-pages.cjs');
 const contentPages=require('../lib/content-pages.cjs');
 const workPhotos=require('../lib/work-photos.cjs');
-const areaAliases=require('../lib/area-aliases.cjs').buildIndex(data.regions);
+const {areaAliases}=require('../lib/region-registry.cjs');
 const xml=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[c]));
 module.exports=(req,res)=>{
  res.setHeader('X-Content-Type-Options','nosniff');
