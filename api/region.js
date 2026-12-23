@@ -16,7 +16,7 @@ module.exports=(req,res)=>{
   if(record && Object.hasOwn(q,'region') && workPhotos.byId.has(record[1])){
    const params=new URLSearchParams();
    for(const [key,value] of Object.entries(q)){
-    if(['region','contentPath','kind'].includes(key))continue;
+    if(['region','contentPath','kind','slug'].includes(key))continue;
     for(const item of [].concat(value))params.append(key,item);
    }
    const rest=params.toString();
