@@ -1,4 +1,4 @@
-const {data,regions,parseRoute,render,renderGuide,buildingGuideFeedItem,directory,sitemapPaths,sitemapGroups,urlPath,origin,getTemplate,services}=require('../lib/region-pages.cjs');
+const {data,regions,parseRoute,render,renderGuide,buildingGuideFeedItem,directory,sitemapPaths,sitemapGroups,urlPath,origin,getTemplate,services,drainForJob}=require('../lib/region-pages.cjs');
 const contentPages=require('../lib/content-pages.cjs');
 const workPhotos=require('../lib/work-photos.cjs');
 const xml=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[c]));
@@ -24,7 +24,7 @@ module.exports=(req,res)=>{
    res.setHeader('Location','/'+contentPath+(rest?'?'+rest:''));
    return res.end();
   }
-  const html=contentPages.render(contentPath,{template:getTemplate(),services,origin});
+  const html=contentPages.render(contentPath,{template:getTemplate(),services,origin,drainForJob});
   if(!html){res.statusCode=404;res.setHeader('X-Robots-Tag','noindex');return res.end('Not found');}
   return res.end(html);
  }
