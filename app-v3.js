@@ -1,6 +1,6 @@
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
-function callNow(){location.href='tel:05078781196'}
+function callNow(){location.href='tel:07045069113'}
 function chatNow(){window.open('https://open.kakao.com/o/sn91CIXi','_blank','noopener,noreferrer')}
 function toggleNav(button){const open=button.getAttribute('aria-expanded')!=='true';button.setAttribute('aria-expanded',String(open));$('#nav').classList.toggle('open',open)}
 $$('#nav a').forEach(a=>a.addEventListener('click',()=>{$('#nav').classList.remove('open');$('.hamb').setAttribute('aria-expanded','false')}));
