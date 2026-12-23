@@ -1,7 +1,6 @@
-const {data,regions,parseRoute,render,renderGuide,buildingGuideFeedItem,directory,sitemapPaths,sitemapGroups,urlPath,origin,getTemplate,services,guides}=require('../lib/region-pages.cjs');
+const {data,regions,parseRoute,render,renderGuide,buildingGuideFeedItem,directory,sitemapPaths,sitemapGroups,urlPath,origin,getTemplate,services}=require('../lib/region-pages.cjs');
 const contentPages=require('../lib/content-pages.cjs');
 const workPhotos=require('../lib/work-photos.cjs');
-const {areaAliases}=require('../lib/region-registry.cjs');
 const xml=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[c]));
 module.exports=(req,res)=>{
  res.setHeader('X-Content-Type-Options','nosniff');
@@ -11,10 +10,21 @@ module.exports=(req,res)=>{
  }
  if(kind==='content'){
   res.setHeader('Content-Type','text/html; charset=utf-8');res.setHeader('Cache-Control','public, max-age=0, s-maxage=3600');
-  const photoRegion=regions.get(String(q.region||''));
-  const photoGuide=guides.get(String(q.region||''));
-  const location=photoRegion?[photoRegion.shortProvince,photoRegion.kind==='city'?areaAliases.display(photoRegion):photoRegion.city,['town','life'].includes(photoRegion.kind)?areaAliases.display(photoRegion):''].filter((v,i,a)=>v&&a.indexOf(v)===i).join(' '):(photoGuide?.area?.name||'');
-  const html=contentPages.render(String(q.contentPath||''),{template:getTemplate(),services,origin,location});
+  const contentPath=String(q.contentPath||'');
+  // Legacy location hints never change the underlying work record.
+  const record=/^workcases\/((?:photo-\d{2}|case-\d{3}))$/.exec(contentPath);
+  if(record && Object.hasOwn(q,'region') && workPhotos.byId.has(record[1])){
+   const params=new URLSearchParams();
+   for(const [key,value] of Object.entries(q)){
+    if(['region','contentPath','kind'].includes(key))continue;
+    for(const item of [].concat(value))params.append(key,item);
+   }
+   const rest=params.toString();
+   res.statusCode=308;
+   res.setHeader('Location','/'+contentPath+(rest?'?'+rest:''));
+   return res.end();
+  }
+  const html=contentPages.render(contentPath,{template:getTemplate(),services,origin});
   if(!html){res.statusCode=404;res.setHeader('X-Robots-Tag','noindex');return res.end('Not found');}
   return res.end(html);
  }
